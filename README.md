@@ -7,6 +7,19 @@ The site at bringinhouse.ai.
 - `og.png` and `og-partners.png` are the pictures shown when a link to each page is shared.
 - `404.html` is shown for an address that does not exist.
 
+## Where it is hosted
+
+Cloudflare serves these files as they are, from an app named `inhouse-site`.
+
+- bringinhouse.ai and www.bringinhouse.ai are attached to that app. The domain is registered at GoDaddy and its DNS is managed at Cloudflare.
+- bringin.house, bringinhouse.io and goin.house forward to https://bringinhouse.ai from GoDaddy.
+- A test address stays available: inhouse-site.morgan-073.workers.dev
+
+This repo is the source. Changing a file here does not change the live site by itself.
+After a change, upload the same files in the Cloudflare dashboard:
+Workers & Pages, `inhouse-site`, New deployment. Upload `index.html`, `404.html`, both
+pictures and the `partners` folder, and nothing else.
+
 ## The request form
 
 "Request early access" sends the visitor's email, and an optional note, to the address in
