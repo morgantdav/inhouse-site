@@ -1,0 +1,21 @@
+# Inhouse
+
+> Inhouse is a private app store for a company. People use Claude or another coding AI to write an app, ship it inside the company with Inhouse, and choose who can use it. Each person signs in with their work account and sees only what they are allowed to see.
+
+- Status: in development. The team building Inhouse will use it first. Early access is by request.
+- Pricing: pay for the platform and for what runs. No seat fees. Rates are not set yet.
+- AI tools: use the one you already have, such as Claude or ChatGPT. There are no Inhouse AI credits to buy.
+- Where it runs: in the customer’s own cloud account or Inhouse’s.
+- Access: people sign in with company accounts. Inhouse checks each data request against that person’s permissions and logs it. Access ends when the company account does.
+- To request early access: open https://bringinhouse.ai/ and choose “Request early access”. The form asks for a work email.
+
+## Pages
+
+- [Inhouse](https://bringinhouse.ai/index.md): The main page: what Inhouse is, a demo of one app opened by three different people, how it works, example apps, and pricing.
+- [Inhouse for CIOs](https://bringinhouse.ai/cio/index.md): For CIOs and IT leaders: one governed place for the apps people build with AI, with company sign-in, access checks and a request log.
+- [Inhouse for analytics teams](https://bringinhouse.ai/analytics/index.md): For analytics and data teams: turn an analysis into an app that other people can run themselves.
+- [Inhouse for partners](https://bringinhouse.ai/partners/index.md): For consulting and advisory firms: publish what the firm builds into a client’s own Inhouse.
+
+## Optional
+
+- [Every page in one file](https://bringinhouse.ai/llms-full.txt): The full text of all four pages.

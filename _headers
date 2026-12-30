@@ -1,0 +1,50 @@
+# Response headers for the Inhouse site. Cloudflare reads this file and does not serve it.
+
+/*
+  Link: <https://bringinhouse.ai/llms.txt>; rel="describedby"; type="text/plain"
+
+/
+  Link: <https://bringinhouse.ai/index.md>; rel="alternate"; type="text/markdown"
+  Vary: Accept
+
+/cio/
+  Link: <https://bringinhouse.ai/cio/index.md>; rel="alternate"; type="text/markdown"
+  Vary: Accept
+
+/analytics/
+  Link: <https://bringinhouse.ai/analytics/index.md>; rel="alternate"; type="text/markdown"
+  Vary: Accept
+
+/partners/
+  Link: <https://bringinhouse.ai/partners/index.md>; rel="alternate"; type="text/markdown"
+  Vary: Accept
+
+/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://bringinhouse.ai/>; rel="canonical"
+  Vary: Accept
+
+/cio/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://bringinhouse.ai/cio/>; rel="canonical"
+  Vary: Accept
+
+/analytics/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://bringinhouse.ai/analytics/>; rel="canonical"
+  Vary: Accept
+
+/partners/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://bringinhouse.ai/partners/>; rel="canonical"
+  Vary: Accept
+
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+
+/llms-full.txt
+  Content-Type: text/plain; charset=utf-8
+
+# Keep the test address out of search results.
+https://inhouse-site.morgan-073.workers.dev/*
+  X-Robots-Tag: noindex

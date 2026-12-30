@@ -1,0 +1,8 @@
+# Inhouse: https://bringinhouse.ai/
+# Search engines and AI agents are welcome on every page.
+
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+
+Sitemap: https://bringinhouse.ai/sitemap.xml
