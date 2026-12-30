@@ -2,8 +2,9 @@
 
 The site at bringinhouse.ai.
 
-- `index.html` is the whole page: text, styles and script in one file. It loads nothing from other sites.
-- `og.png` is the picture shown when the link is shared.
+- `index.html` is the whole main page: text, styles and script in one file. It loads nothing from other sites.
+- `partners/index.html` is the page for consulting and advisory firms, at bringinhouse.ai/partners/. It is also one file.
+- `og.png` and `og-partners.png` are the pictures shown when a link to each page is shared.
 - `404.html` is shown for an address that does not exist.
 
 ## The request form
@@ -15,7 +16,8 @@ shows "Request received" only after that reply; if anything fails it says so and
 the visitor typed.
 
 `PAGE_VERSION` in the same place is written to each row, so two versions of the page can be
-compared later.
+compared later. The main page writes `a`. The partners page uses the same form and writes
+`partners`.
 
 To change where requests go, change `REQUEST_URL` and the matching address in the
-`connect-src` part of the `Content-Security-Policy` line at the top of `index.html`.
+`connect-src` part of the `Content-Security-Policy` line at the top of both pages.
