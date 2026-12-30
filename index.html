@@ -1,0 +1,2110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fafaf7">
+<meta name="description" content="Build with Claude or ChatGPT. Publish to Inhouse. We connect your data and run the app behind your company sign-in. Each person sees only what they’re allowed to see.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:; form-action 'none'; base-uri 'none'; connect-src https://script.google.com https://script.googleusercontent.com">
+<title>Inhouse — Your company’s private app store</title>
+<link rel="canonical" href="https://bringinhouse.ai/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Inhouse">
+<meta property="og:title" content="Inhouse — Your company’s private app store">
+<meta property="og:description" content="Build with Claude or ChatGPT. Publish to Inhouse. We connect your data and run the app behind your company sign-in. Each person sees only what they’re allowed to see.">
+<meta property="og:url" content="https://bringinhouse.ai/">
+<meta property="og:image" content="https://bringinhouse.ai/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiBmaWxsPSIjMTAzZmQ3Ij48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwIDYxKSI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwIDIyMykgcm90YXRlKC01Ni4wMDApIj48ZyBjbGFzcz0ibGVhZiIgc3R5bGU9Ii0tdHVybjotNy4wMGRlZyI+PHJlY3QgeD0iLTM3LjAiIHk9Ii0yMDgiIHdpZHRoPSI3NCIgaGVpZ2h0PSIyNDQiIHJ4PSIzNiIgc3Ryb2tlPSIjZmFmYWY3IiBzdHJva2Utd2lkdGg9IjkiIGZpbGw9IiMxMDNjY2UiLz48L2c+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCAyMjMpIHJvdGF0ZSgtMzcuMzMzKSI+PGcgY2xhc3M9ImxlYWYiIHN0eWxlPSItLXR1cm46LTQuNjdkZWciPjxyZWN0IHg9Ii0zNy4wIiB5PSItMjA4IiB3aWR0aD0iNzQiIGhlaWdodD0iMjQ0IiByeD0iMzYiIHN0cm9rZT0iI2ZhZmFmNyIgc3Ryb2tlLXdpZHRoPSI5IiBmaWxsPSIjMTAzY2NlIi8+PC9nPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDAgMjIzKSByb3RhdGUoLTE4LjY2NykiPjxnIGNsYXNzPSJsZWFmIiBzdHlsZT0iLS10dXJuOi0yLjMzZGVnIj48cmVjdCB4PSItMzcuMCIgeT0iLTIwOCIgd2lkdGg9Ijc0IiBoZWlnaHQ9IjI0NCIgcng9IjM2IiBzdHJva2U9IiNmYWZhZjciIHN0cm9rZS13aWR0aD0iOSIgZmlsbD0iIzEwM2NjZSIvPjwvZz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwIDIyMykgcm90YXRlKDAuMDAwKSI+PGcgY2xhc3M9ImxlYWYiIHN0eWxlPSItLXR1cm46MC4wMGRlZyI+PHJlY3QgeD0iLTM3LjAiIHk9Ii0yMDgiIHdpZHRoPSI3NCIgaGVpZ2h0PSIyNDQiIHJ4PSIzNiIgc3Ryb2tlPSIjZmFmYWY3IiBzdHJva2Utd2lkdGg9IjkiIGZpbGw9IiMxMDNjY2UiLz48L2c+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIwMCAyMjMpIHJvdGF0ZSgxOC42NjcpIj48ZyBjbGFzcz0ibGVhZiIgc3R5bGU9Ii0tdHVybjoyLjMzZGVnIj48cmVjdCB4PSItMzcuMCIgeT0iLTIwOCIgd2lkdGg9Ijc0IiBoZWlnaHQ9IjI0NCIgcng9IjM2IiBzdHJva2U9IiNmYWZhZjciIHN0cm9rZS13aWR0aD0iOSIgZmlsbD0iIzEwM2NjZSIvPjwvZz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwIDIyMykgcm90YXRlKDM3LjMzMykiPjxnIGNsYXNzPSJsZWFmIiBzdHlsZT0iLS10dXJuOjQuNjdkZWciPjxyZWN0IHg9Ii0zNy4wIiB5PSItMjA4IiB3aWR0aD0iNzQiIGhlaWdodD0iMjQ0IiByeD0iMzYiIHN0cm9rZT0iI2ZhZmFmNyIgc3Ryb2tlLXdpZHRoPSI5IiBmaWxsPSIjMTAzY2NlIi8+PC9nPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDAgMjIzKSByb3RhdGUoNTYuMDAwKSI+PGcgY2xhc3M9ImxlYWYiIHN0eWxlPSItLXR1cm46Ny4wMGRlZyI+PHJlY3QgeD0iLTM3LjAiIHk9Ii0yMDgiIHdpZHRoPSI3NCIgaGVpZ2h0PSIyNDQiIHJ4PSIzNiIgc3Ryb2tlPSIjZmFmYWY3IiBzdHJva2Utd2lkdGg9IjkiIGZpbGw9IiMxMDNjY2UiLz48Y2lyY2xlIGN4PSIwIiBjeT0iLTE4MyIgcj0iNi41IiBmaWxsPSIjZmFmYWY3Ii8+PC9nPjwvZz48L2c+PC9zdmc+">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#10100f;--paper:#fafaf7;--blue:#103cce;--muted:#4a4a48;--rule:#adaeaa;--wash:#eeeeea;--sans:"Helvetica Neue",Helvetica,Arial,sans-serif;--serif:"Times New Roman",Times,serif;--mono:"SFMono-Regular",Menlo,Consolas,monospace;color-scheme:light}
+html{scroll-behavior:smooth;scroll-padding-top:1rem}
+body{margin:0;font:1.125rem/1.4 var(--sans);color:var(--ink);background:var(--paper);letter-spacing:-.015em;-webkit-font-smoothing:antialiased}
+body:has(dialog[open]){overflow:hidden}
+figure,h1,h2,h3,p,ol,dl,dd{margin:0}
+svg{width:100%;height:auto;display:block}
+ol{padding:0;list-style:none}
+a,.plain,.edition{text-decoration:underline;text-underline-offset:.17em;text-decoration-thickness:1px;color:var(--blue)}
+a,button,summary,input{touch-action:manipulation}
+button,input{border-radius:0;font:inherit;letter-spacing:inherit;color:inherit}
+button{padding:0;background:none;border:none}
+button,summary,input[type=range]{cursor:pointer}
+button:focus-visible,summary:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+button:hover,a:hover,summary:hover{color:var(--blue)}
+a:hover,.plain:hover,.edition:hover{text-decoration-thickness:2px}
+[hidden]{display:none!important}
+.skip{position:fixed;top:.75rem;left:.75rem;z-index:9;padding:.8rem;background:white;transform:translateY(-150%)}
+.skip:focus{transform:none}
+.wrap{width:min(88%,78rem);margin-inline:auto}
+.btn{background:var(--blue);color:#fff;display:inline-flex;align-items:center;justify-content:center;padding:.85rem 1.25rem;min-height:3.15rem;font:500 1.055rem/1.3 var(--sans);letter-spacing:-.018em;text-decoration:none}
+.btn:hover{background:var(--ink);color:white}
+.topbar,.main-nav,.end,.join,.review .wrap,.review nav,.notice-head,.plain-samples,.brief nav,.poster-bar,.poster-credit,.ledger-head,.dir-top,.rule-line,.choose,.roles,.view-header,.period-buttons,#switch-sheet,#security-switch,.mock-links,.copy-actions,.outcome{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.topbar{position:relative;min-height:5.75rem;gap:2.1rem;border-bottom:2px solid;font-size:1.06rem;font-weight:500}
+.brand{display:block;color:var(--ink);flex:none;width:10.2rem;text-decoration:none}
+.brand:hover{text-decoration:none;color:var(--ink)}
+.brand span,.text-only,#nav-toggle{display:none}
+.descriptor{margin-right:auto;letter-spacing:-.025em}
+.main-nav{gap:clamp(1.32rem,2.6vw,2.45rem);font-size:1.015rem}
+.main-nav a{padding-block:.7rem;color:inherit;text-decoration:none;white-space:nowrap}
+.main-nav a:hover{text-decoration:underline}
+.edition{line-height:1.3;min-height:2.8rem;font-size:1rem;white-space:nowrap}
+.hero{padding:clamp(2.6rem,3.8vw,4rem) 0 clamp(3rem,4vw,4rem)}
+h1{font-size:min(8.8vw,7.78rem);font-weight:700;line-height:1;letter-spacing:-.044em;white-space:nowrap;margin:0 0 0 -.039em}
+.introduction{display:grid;grid-template-columns:39.5% 37% 1fr;align-items:start;margin-top:clamp(2.4rem,3.95vw,3.65rem)}
+.introduction .qualifier{font-weight:500;font-size:clamp(1.2rem,1.92vw,1.71rem);letter-spacing:-.032em;line-height:1.18}
+.pitch{font-size:clamp(1.0625rem,1.49vw,1.3rem);line-height:1.32;max-width:21.3em;text-wrap:pretty}
+.introduction .btn{justify-self:end}
+.samples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:clamp(3rem,4vw,4rem) -1.65% 0}
+.card-link{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;color:var(--blue);position:relative;min-width:0}
+.card-link span{font:500 1.04rem/1.36 var(--sans);text-underline-offset:.18em;text-decoration:underline;letter-spacing:-.02em;padding:.8rem 0 .45rem}
+.card-link svg{overflow:visible}
+.card-link:hover span{text-decoration-thickness:2px}
+.card-link .leaf{transition:transform .25s ease-out}
+.card-link:is(:hover,:focus-visible) .leaf{transform:rotate(var(--turn))}
+.block{padding:clamp(3.8rem,6.15vw,5.8rem) 0;border-top:2px solid}
+.chapter,.example,.reuse{display:grid;grid-template-columns:39.5% 1fr;align-items:start}
+h2{font-size:clamp(2rem,3.25vw,2.95rem);line-height:1.06;letter-spacing:-.042em}
+h3{font-size:clamp(1.5rem,2.2vw,2.05rem);line-height:1.1;letter-spacing:-.035em}
+.chapter h2{max-width:95%;text-wrap:balance}
+.chapter-text{font-size:clamp(1.32rem,1.99vw,1.75rem);line-height:1.28;letter-spacing:-.029em;max-width:28em;text-wrap:pretty}
+.example,.directory,.experiment{margin-top:clamp(2.6rem,4.3vw,4rem)}
+.example{grid-template-columns:39.5% 60.5%}
+.definition{grid-column:1;grid-row:1;width:88%;border-top:5px solid var(--blue)}
+.definition figcaption,.view-type,.aside-note,.view-tag,.authors,.sheet-status,.fiction,.dir-top span,.outcome small{font-size:.93rem;line-height:1.4;color:var(--muted);letter-spacing:-.008em}
+.definition figcaption{padding:.86rem 0 1.3rem;color:var(--blue)}
+.definition h3{margin-bottom:1rem}
+dl>div{border-top:1px solid var(--rule);display:grid;grid-template-columns:6.5rem 1fr;gap:.75rem;font-size:1rem;padding:.7rem 0}
+dt{color:var(--muted)}
+.procedure{grid-column:2;grid-row:1;counter-reset:step}
+.procedure li{counter-increment:step;border-top:1px solid var(--rule);position:relative;padding:.93rem 0 1.08rem 3.35rem;line-height:1.4;font-size:clamp(1.08rem,1.42vw,1.2rem);text-wrap:pretty}
+.procedure li:before{content:counter(step) ".";position:absolute;left:0;color:var(--blue);font-weight:700}
+.procedure li:last-child{padding-bottom:0}
+.dir-top,.ledger-head{border-block:2px solid;padding:.96rem 0;font-size:1.23rem;line-height:1.3;letter-spacing:-.025em}
+#open-copy{color:inherit;text-decoration:none}
+.reuse{align-items:start;padding-top:clamp(3.5rem,6.6vw,6rem)}
+.reuse-copy{padding-right:12%}
+.reuse-copy p{margin:1.1rem 0}
+.reuse-copy .aside-note{max-width:23rem;margin-bottom:0}
+.inspect-link{display:inline-flex;align-items:center;min-height:2.5rem}
+.ledger{padding:0 clamp(1.35rem,3.4vw,3.15rem) 1.75rem;background:var(--wash);border-top:5px solid var(--blue)}
+.ledger-head{border-top:0;border-bottom:1px solid #9da0a4;padding:1.26rem 0;align-items:baseline;font-size:1.4rem}
+.authors{margin-top:1.14rem}
+.payout{display:flex;flex-direction:column;gap:.33rem;margin-top:1.7rem;line-height:1.2}
+.payout output,.mock-result output{font-size:clamp(2.65rem,4vw,3.75rem);letter-spacing:-.046em;line-height:1.15;font-weight:500;font-variant-numeric:tabular-nums}
+#quarter-detail{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.72rem;padding:.97rem 0 0}
+#quarter-detail div{display:grid;font-size:1rem}
+.rule-line{font-size:1rem;border-block:1px solid var(--rule);margin-top:1.25rem;padding:.82rem 0}
+.rule-line strong{font-weight:500;text-align:right}
+.copy-actions{flex-wrap:wrap;gap:.5rem}
+.sheet-status{margin-top:.88rem}
+#back-to-month{display:block;padding-top:.45rem}
+details{border-top:1px solid var(--rule)}
+details:last-child{border-bottom:1px solid var(--rule)}
+details p{max-width:40em;margin-bottom:1.65rem}
+summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;list-style:none;font-size:1.2rem;line-height:1.4;font-weight:500;letter-spacing:-.025em;padding:1.1rem 0}
+summary::-webkit-details-marker{display:none}
+.fold{font:normal 1.6rem/1 var(--sans);flex:none}
+details[open] .fold{transform:rotate(45deg)}
+.inspector{border:none}
+.inspector summary{font-size:1.045rem}
+.inspector dl{padding-bottom:1.25rem}
+#security-switch,.choose{border-top:1px solid var(--ink);padding:.92rem 0;flex-wrap:wrap}
+#role-title,#security-switch>span{font-weight:500}
+.period-buttons,#switch-sheet,.roles{gap:0;justify-content:initial}
+[data-period],[data-role]{font-size:1rem;line-height:1.2;min-height:2.8rem;padding:.6rem 1.15rem;border:1px solid var(--ink);margin-right:-1px}
+:is([data-role],[data-period]):focus-visible{outline-offset:-5px;outline-color:#d33b14}
+:is([data-role],[data-period]):hover{background:var(--wash)}
+:is([data-role],[data-period])[aria-pressed=true]{background:var(--ink);color:white;text-decoration:underline;text-underline-offset:.18em}
+:is([data-role],[data-period])[aria-pressed=true]:focus-visible{outline-color:white}
+#switch-sheet{margin:1rem 0}
+.views{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem;margin-top:1rem}
+.view{padding:1.45rem 1.6rem 1rem;position:relative;border-top:5px solid;background:var(--wash)}
+.live{border-color:var(--blue)}
+.blocked{border-color:var(--ink)}
+.view-header h3{font-size:1.54rem}
+.view-type{position:absolute;right:1.65rem;top:1.7rem}
+table{border-collapse:collapse;width:100%;text-align:left;margin-top:1.3rem;font-variant-numeric:tabular-nums}
+td,th{padding:.82rem 0}
+th{font-size:.95rem;font-weight:400;color:var(--muted)}
+td{border-top:1px solid var(--rule)}
+td:last-child,th:last-child{text-align:right}
+.view td{font:1.075rem/1.5 var(--mono);letter-spacing:-.03em}
+.denied{display:grid;align-content:center;min-height:13.8rem;gap:.5rem;line-height:1.25}
+.denied strong{font-size:1.5rem}
+.outcome{align-items:baseline;padding-top:1.22rem}
+.outcome small{flex-shrink:0}
+.answers{margin-top:clamp(2.6rem,5vw,4.8rem);margin-left:39.5%}
+.pricing .chapter-text+p{margin-top:1.05rem}
+.join{border-top:1px solid;margin-top:3.25rem;padding-top:1.65rem}
+.join p{max-width:36rem}
+.join button{flex-shrink:0}
+.end{border-top:2px solid;padding:2.1rem 0 2.6rem;font-size:.98rem}
+.end .brand{width:7.2rem}
+.end>span{margin-right:auto}
+
+/* The plain edition keeps the examples in the flow of a short document. */
+.reading{--paper:#fff;--ink:#101010;--blue:#042aae;--wash:#f6f6f6;--muted:#444;background:#fff}
+.reading :is(header,main,footer,dialog),.brief{font:1.25rem/1.43 var(--serif);letter-spacing:normal}
+.reading :is(header,main,footer) .wrap,.reading footer.wrap,.brief{width:min(88%,46rem);margin-inline:auto}
+.reading .topbar{display:flex;flex-wrap:wrap;min-height:0;padding:2.4rem 0 0;gap:.7rem 1rem;border:0}
+.reading .brand{width:auto;font:bold 1.6rem/1.2 var(--serif)}
+.reading .brand svg,.reading .card-link svg,.reading #nav-toggle{display:none}
+.reading .brand span{display:block}
+.reading .descriptor,.notice-head span{font-size:1.06rem;font-weight:400;letter-spacing:0}
+.reading .edition{margin-left:auto}
+.reading .main-nav,.brief nav{display:flex;position:static;width:100%;order:4;flex-flow:row wrap;gap:.4rem 1.45rem;justify-content:start;padding:.7rem 0;border-block:1px solid;box-shadow:none;font:normal 1.09rem var(--serif)}
+.reading .main-nav a{color:var(--blue);text-decoration:underline;padding:.1rem 0}
+.reading .hero{padding:0 0 2.6rem}
+.reading h1,.brief h2{font:bold clamp(2.15rem,5vw,3.08rem)/1.07 var(--serif);white-space:normal;letter-spacing:-.025em;margin:2.4rem 0 1.2rem}
+.reading h1 span{display:inline}
+.reading :is(.introduction,.example,.chapter,.reuse,.join){display:block;margin-top:0}
+.reading .introduction p,.brief p,.reading .chapter-text,.reading .procedure li{font:inherit;letter-spacing:0;max-width:none;margin:0 0 .92em}
+.reading .qualifier br{display:none}
+.reading .qualifier br+span:before{content:" "}
+.reading :is(.btn,.card-link,.card-link span),.brief button{width:auto;min-height:0;padding:0;background:none;color:var(--blue);font:inherit;letter-spacing:0;text-decoration:underline;text-underline-offset:.14em}
+.reading .btn:hover,.reading .card-link:hover,.brief button:hover{text-decoration-thickness:2px}
+.reading .samples,.plain-samples{display:flex;justify-content:flex-start;align-items:baseline;gap:.35rem 1rem;flex-wrap:wrap;margin:1.5rem 0 0}
+.reading .text-only{display:inline}
+.reading .block{border-top:1px solid;padding-block:2.3rem}
+.reading :is(main,dialog) h2{font:bold 1.93rem/1.15 var(--serif);letter-spacing:-.02em;margin-bottom:.75rem}
+.reading :is(main,dialog) h3{font:bold 1.55rem/1.14 var(--serif);letter-spacing:-.015em}
+.reading .procedure{padding-left:1.5rem;list-style:decimal}
+.reading .procedure li{border:0;padding:0}
+.reading .procedure li:before{content:none}
+.reading .definition,.reading .ledger,.reading .view{width:auto;border-top:1px solid;background:transparent}
+.reading .definition{margin:1.5rem 0 0;border-left:3px solid var(--ink);padding-left:1.25rem;border-top:none}
+.reading .ledger{padding:0 0 1rem;border-block:1px solid}
+.reading .view{padding:1rem 0 .5rem}
+.reading .view-type{position:static;margin-top:.48rem}
+.reading .directory,.reading .experiment,.reading .answers{margin:1.6rem 0 0}
+.reading .reuse-copy{padding:0 0 1.15rem}
+.reading .reuse{padding-top:2.6rem}
+.reading :is(.task){display:none}
+.reading .payout output,.reading .mock-result output{font:bold 2.2rem/1.2 var(--serif);letter-spacing:0}
+.reading :is(.choose,#security-switch){display:grid;gap:.8rem}
+.reading .outcome{display:grid;gap:.5rem}
+.reading .join{border-top:none;padding-top:1rem}
+.reading .join p{margin-bottom:.9rem}
+.reading .end{font-size:1.06rem;border-top:1px solid;padding-block:1.3rem}
+.reading summary{font-weight:600;letter-spacing:0}
+.reading .view td{font-family:var(--serif);letter-spacing:0}
+/* Comparison material follows the footer. */
+.review{padding-block:1.4rem;border-block:1px solid #969895;background:#e5e6e3}
+.review h2{font:600 1.15rem/1.3 var(--sans);letter-spacing:-.02em}
+.review a{font-size:1rem;line-height:1.4;color:#222}
+.review nav{gap:1.65rem}
+.text-sample{padding:3rem 0 5.5rem;background:white;color:black}
+.notice-head{justify-content:flex-start;align-items:baseline;margin:0 0 .75rem}
+.notice-head strong{font-size:1.6rem}
+.brief h2{margin-top:3.15rem}
+.poster{padding:2rem 0 4rem;background:#f43c18;color:#0d0b08}
+.poster-bar{padding-bottom:1.3rem;border-bottom:2px solid;font-weight:600}
+.poster-bar svg{width:10.2rem}
+.poster h2{font-weight:700;font-size:min(7.55vw,6.68rem);line-height:.97;letter-spacing:-.046em;margin:clamp(2.7rem,4vw,4rem) 0 .58em}
+.poster-credit{margin-top:2.4rem;gap:1.8rem}
+.poster-credit p{font-size:clamp(1.2rem,1.8vw,1.55rem);max-width:30em;line-height:1.27;letter-spacing:-.025em}
+.poster .btn{background:#101010;color:white;flex-shrink:0}
+.poster .btn:hover{background:white;color:black}
+dialog{background:var(--paper);color:var(--ink);padding:2.2rem;width:min(31rem,93%);max-width:94%;max-height:90dvh;border:1.5px solid;border-top:7px solid var(--blue);margin:auto;overflow:auto;overscroll-behavior:contain}
+dialog::backdrop{background:#15171699}
+.x{position:absolute;right:.75rem;top:.55rem;font:2rem/1 var(--sans);width:2.8rem;height:2.8rem}
+dialog h2{font-size:2.14rem;line-height:1.15;letter-spacing:-.037em;margin:1.16rem 1rem .8rem 0}
+dialog p{font-size:1.06rem;line-height:1.42;margin-bottom:1.25rem}
+#request-result:focus{outline:none}
+dialog .btn{width:100%}
+dialog small{display:block;font-size:.92rem;color:var(--muted);margin-top:.85rem}
+dialog input[type=email]{display:block;font:1.13rem var(--sans);padding:.82rem;margin:.4rem 0 1.1rem;border:1px solid;width:100%}
+dialog label,.switch,.range-limits{display:flex;justify-content:space-between;align-items:center;gap:.6rem;font-weight:600;font-size:1rem}
+#invalid{color:#a02315;margin:-.25rem 0 1rem}
+dialog input[aria-invalid=true]{border-color:#a02315}
+.mock-head{font-size:.95rem;color:var(--muted)}
+.mock-result{border-top:1px solid;border-bottom:1px solid var(--rule);display:grid;gap:.4rem;margin-bottom:1.2rem;padding:1rem 0}
+.mock-result span{font-size:1rem}
+.mock-result output{font-size:2.5rem}
+input[type=range]{width:100%;height:2.6rem;margin:0;display:block;accent-color:var(--blue)}
+.range-limits{font-size:.9rem;font-weight:400;color:var(--muted)}
+.mock-links{margin-top:1.4rem;font-size:1.04rem;flex-wrap:wrap}
+.fiction{margin-top:1.3rem;border-top:1px solid var(--rule);padding-top:1rem}
+.mock details.inspector{border-top:1px solid var(--rule);margin-top:1.2rem}
+.switch{min-height:2.8rem;width:100%}
+.switch span{width:1.37rem;height:1.37rem;border:1.5px solid}
+.switch[aria-pressed=true] span{position:relative;background:var(--blue);border-color:var(--blue)}
+.switch[aria-pressed=true] span:after{position:absolute;display:block;content:"";width:6px;height:12px;left:6px;top:1px;border:solid white;border-width:0 2px 2px 0;transform:rotate(43deg)}
+#invoices{margin-top:.5rem}
+#invoices th,#invoices td{font-size:1rem}
+#invoices :is(th,td):nth-child(2){text-align:center}
+@media(max-width:69rem){
+ .wrap{width:90%}
+ .topbar{gap:1.4rem;min-height:5rem}
+ .descriptor,.edition,.main-nav{font-size:.97rem}
+ .main-nav{gap:1.28rem}
+ .brand,.poster-bar svg{width:8.72rem}
+ .introduction{grid-template-columns:38.5% 37.5% 1fr}
+ .introduction .qualifier{font-size:1.87vw}
+ .introduction .btn{font-size:1rem;padding-inline:1rem}
+ .pitch{font-size:max(1rem,1.64vw)}
+ .answers{margin-left:0}
+ .views{gap:1.35rem}
+ .task{padding-right:1rem}
+ .card-link span{font-size:1rem}
+ .procedure li{padding-left:2.1rem}
+ .ledger{padding-inline:1.5rem}
+}
+@media(max-width:60rem){
+ .topbar{gap:1.4rem}
+ .descriptor{max-width:10rem;font-size:.94rem;line-height:1.21}
+ .reading .descriptor{max-width:none}
+ .main-nav{gap:1.08rem}
+ .introduction{grid-template-columns:47% 53%;grid-template-rows:auto auto;row-gap:1.38rem}
+ .pitch{grid-column:2;grid-row:1/3;font-size:1.2rem}
+ .introduction .btn{grid-column:1;justify-self:start}
+ .introduction .qualifier{font-size:clamp(1.15rem,2.46vw,1.42rem)}
+ .chapter,.example,.reuse{grid-template-columns:38% 62%}
+ h2{font-size:1.97rem}
+ .chapter-text{font-size:1.32rem}
+ .example{grid-template-columns:42% 58%}
+ .definition{width:90%}
+ .definition dl>div{grid-template-columns:5.14rem 1fr}
+ .reuse-copy{padding-right:9%}
+ .outcome{align-items:flex-start;flex-direction:column;gap:.57rem}
+ .view{padding:1.3rem}
+ .view-type{position:static;margin-top:.35rem}
+ .join p{max-width:24em}
+}
+@media(max-width:52rem){
+ .brand,.poster-bar svg{width:8.25rem}
+ .topbar{gap:1rem}
+ .descriptor{margin-right:auto;max-width:unset;font-size:1rem}
+ .topbar #nav-toggle{display:inline-block;order:3;padding:.7rem 0;font-size:1rem}
+ .reading .topbar #nav-toggle{display:none}
+ .main-nav{display:none;background:var(--paper);position:absolute;left:0;top:100%;width:100%;flex-wrap:wrap;gap:.25rem 1.1rem;z-index:5;padding:1rem 0;box-shadow:0 2px var(--ink);justify-content:flex-start}
+ .main-nav.show{display:flex}
+ .main-nav a{padding:.66rem 0}
+ .view-header h3{font-size:1.27rem}
+ .task{display:none}
+ .chapter h2{max-width:8em}
+ .reading .chapter h2{max-width:none}
+ .procedure li{font-size:1.04rem}
+ .definition dl>div{grid-template-columns:1fr;gap:.1rem}
+ .choose,#security-switch{align-items:flex-start;flex-direction:column}
+ .reuse,.example{grid-template-columns:100%;gap:2rem}
+ .definition{width:100%;grid-row:2;grid-column:1}
+ .definition dl>div{grid-template-columns:6.7rem 1fr}
+ .procedure{grid-row:1;grid-column:1}
+ .reuse-copy{padding-right:0}
+ .ledger{padding-inline:1.35rem}
+ .reuse-copy .aside-note{display:inline-block;margin:0 0 0 .9rem}
+ .reading .reuse-copy .aside-note{display:block;margin-left:0}
+}
+
+@media(max-width:43rem){
+ .wrap{width:89%}
+ .topbar{min-height:4.2rem;gap:1.25rem}
+ .topbar .brand{width:7.5rem;margin-right:auto}
+ .descriptor{display:none}
+ .topbar .edition,.topbar #nav-toggle{font-size:.975rem}
+ .hero{padding:1.82rem 0 2.2rem}
+ .hero:before{content:"A private app store for your company";display:block;font-size:1.03rem;line-height:1.3;letter-spacing:-.016em;margin-bottom:1.16rem}
+ h1{white-space:normal;line-height:.97;font-size:clamp(2rem,14.34vw,5.45rem);letter-spacing:-.037em}
+ h1 span{display:block}
+ .introduction{display:block;margin-top:1.63rem}
+ .introduction .qualifier{font-size:clamp(1.15rem,4.96vw,1.41rem);line-height:1.2;font-weight:600}
+ .introduction .pitch{margin:1.02rem 0 1.36rem;font-size:clamp(1.0625rem,4.39vw,1.18rem);line-height:1.4;max-width:27em}
+ .introduction .btn{min-height:3rem;padding:.82rem 1.1rem}
+ .samples{margin:2.3rem -2% 0}
+ .card-link span{font:500 clamp(.84rem,3.52vw,1rem)/1.3 var(--sans);letter-spacing:-.027em;padding-top:.74rem}
+ .card-link svg{width:100%}
+ .block{padding:2.6rem 0}
+ .chapter,.example{display:block}
+ .chapter h2{font-size:2rem;max-width:none;letter-spacing:-.038em;margin-bottom:1.16rem}
+ .chapter-text{font-size:1.21rem;line-height:1.37;letter-spacing:-.018em}
+ .example,.directory,.experiment,.reuse{margin-top:1.9rem}
+ .definition{margin-top:2rem;border-width:3px}
+ .procedure li{line-height:1.46;padding-left:1.86rem}
+ .definition figcaption{padding-bottom:.7rem}
+ .dir-top,.ledger-head{font-size:1.1rem}
+ .dir-top span,.view-tag{font-size:.82rem}
+ .owner{display:none}
+ .reuse{padding-top:1.75rem;gap:1.48rem}
+ .reuse-copy p,.pricing .chapter-text+p,details p,.join,.outcome{font-size:1.055rem}
+ .reuse-copy p{margin:.9rem 0 .62rem}
+ .reuse-copy .aside-note{display:block;margin:.66rem 0 0;font-size:.9rem}
+ .ledger{padding:0 1rem 1.28rem;border-width:3px}
+ .ledger-head{padding-block:1rem}
+ .rule-line{font-size:.93rem}
+ .inspector dl>div{grid-template-columns:5.2rem 1fr}
+ .roles,.period-buttons,#switch-sheet{display:grid;width:100%;grid-template-columns:1fr 1fr}
+ .roles{grid-template-columns:1fr 1.08fr 1.74fr}
+ [data-role],[data-period]{font-size:.92rem;min-height:2.85rem;padding:.47rem .25rem;letter-spacing:-.02em}
+ #security-switch,.choose,.reading :is(.choose,#security-switch){gap:.65rem;font-size:1.04rem}
+ .reading :is(.choose,#security-switch){display:block}
+ .reading :is(.roles,.period-buttons){margin-top:.72rem}
+ .views{gap:1.1rem}
+ .view,.reading .view{padding:.86rem 0 0;border-top-width:3px;background:transparent}
+ .view-header h3,.reading main .view-header h3{font-size:1.18rem}
+ .view-type{font-size:.88rem;margin-top:.26rem}
+ table{margin-top:.55rem}
+ td,th{padding:.7rem 0}
+ .view th{font-size:.84rem}
+ .view td,.reading .view td{font:normal clamp(.82rem,3.36vw,.985rem)/1.35 var(--sans);font-variant-numeric:tabular-nums;letter-spacing:-.016em}
+ .denied{min-height:10rem}
+ .denied strong{font-size:1.12rem}
+ .denied span{font-size:.9rem}
+ summary{font-size:1.08rem;line-height:1.34}
+ .outcome small{font-size:.875rem}
+ .answers{margin-top:2rem}
+ .join{display:grid;margin-top:1.7rem;gap:1.37rem;justify-items:start}
+ .end{font-size:.89rem;gap:.6rem;padding:1.7rem 0}
+ .end .brand{width:5.88rem}
+ .reading :is(header,main,footer,dialog),.brief{font-size:1.15rem;line-height:1.44}
+ .reading .topbar{padding-top:1.58rem;gap:.62rem}
+ .reading .topbar .brand{width:auto}
+ .reading .descriptor{display:block;order:3;flex-basis:100%;font-size:1.04rem}
+ .reading .edition{order:2}
+ .reading .hero:before{display:none}
+ .reading .main-nav,.brief nav{gap:.55rem 1.1rem;font-size:1.03rem}
+ .reading h1,.brief h2{margin:1.9rem 0 1.07rem}
+ .reading .end{font-size:1rem;flex-wrap:wrap}
+ .reading .end .brand{font-size:1.38rem}
+ .reading .samples,.plain-samples{gap:.55rem 1rem}
+ .reading .samples .text-only{display:block;flex-basis:100%}
+ .review .wrap,.notice-head,.poster-credit,.poster-bar{flex-wrap:wrap;gap:1rem}
+ .review nav{gap:1.21rem}
+ .review.narrow a{font-size:.92rem}
+ .notice-head,.poster-bar{gap:.55rem;align-items:start;flex-direction:column}
+ .notice-head span,.poster-bar span{font-size:1rem}
+ .text-sample{padding:2.5rem 0 3.5rem}
+ .poster h2{font-size:12.3vw;margin:2.4rem 0 2.1rem}
+ .poster .roll{height:6rem}
+ .poster-credit{margin-top:1.9rem;gap:1.7rem}
+ dialog{padding:1.74rem 1.16rem}
+ dialog h2{font-size:1.85rem}
+ .mock-head,.fiction{font-size:.88rem}
+ .mock-links{font-size:.99rem}
+ #invoices td,#invoices th{font-size:.91rem}
+}
+@media(max-width:24rem){
+ .topbar{gap:1rem}
+ .topbar .brand{width:6.5rem}
+ .hero:before{font-size:.94rem}
+ .introduction .qualifier{font-size:4.98vw}
+ .card-link span{font-size:.8rem}
+ .views{gap:.85rem}
+ .view th{font-size:.78rem}
+ [data-role],[data-period]{font-size:.83rem}
+ .ledger{padding-inline:.84rem}
+ .end{flex-wrap:wrap}
+ .review.narrow .wrap{align-items:start;flex-direction:column}
+ .reading .main-nav,.brief nav{gap:.48rem .73rem}
+ .dir-top span{max-width:5.6rem;text-align:right}
+ .rule-line{font-size:.88rem}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .card-link .leaf,.card-link:is(:hover,:focus-visible) .leaf{transition:none;transform:none}
+}
+/* One interactive directory for both editions */
+.text-link,.reading .explore a.btn,.brief .explore a{font:inherit;letter-spacing:inherit;color:var(--blue);text-decoration:underline;text-underline-offset:.16em;text-decoration-thickness:1px}
+.text-link:hover{text-decoration-thickness:2px}
+.explore{display:flex;flex-direction:column;align-items:center;justify-self:end;gap:.9rem;font-size:1rem}
+.introduction .explore .btn{white-space:nowrap}
+.pitch{max-width:20.4em}
+.reading .explore,.brief .explore{flex-direction:row;gap:.6rem 1.3rem;font:inherit;flex-wrap:wrap;justify-content:start}
+.reading .explore .btn,.brief .explore .btn{background:none;padding:0;min-height:0}
+.reading .explore .btn:hover,.brief .explore .btn:hover{color:var(--blue);text-decoration-thickness:2px}
+.reading .card-link span{font:inherit;letter-spacing:0;padding:0}
+.samples .card-link span{font-weight:500}
+a.btn:hover{color:#fff}
+.store{margin-top:clamp(2.4rem,4vw,3.6rem);font-variant-numeric:tabular-nums}
+.store:focus,#app-name:focus{outline:none}
+.store-head,.store-nav,.departments,.more,.mock-foot,#related{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:.4rem 1rem}
+.store-head{border-top:5px solid var(--ink);border-bottom:1px solid var(--ink);padding:1.04rem 0}
+.store-head h3{font-size:1.62rem;font-weight:600}
+.store-head span,#visible-count,.mock-foot{font-size:.94rem;color:var(--muted)}
+.store-nav{padding:.65rem 0;border-bottom:1px solid}
+.departments{gap:.35rem 1.45rem;justify-content:flex-start;letter-spacing:-.02em}
+.departments button{min-height:2.6rem;font-size:1.04rem}
+.departments button[aria-pressed=true]{color:var(--blue);text-decoration:underline;text-underline-offset:.38em;text-decoration-thickness:2px;font-weight:600}
+.store-columns,.store-line{display:grid;align-items:center;grid-template-columns:4.4% 24.2% 32.8% 16% 13% 9.6%;width:100%;text-align:left}
+.store-columns{color:var(--muted);padding-block:.8rem;font-size:.96rem}
+.store-columns span:nth-child(5),.audience,.go{text-align:right}
+.ranking{border-bottom:2px solid}
+.ranking li{border-top:1px solid var(--rule)}
+.store-line{padding:1.15rem 0;line-height:1.28;font-size:1.1rem;letter-spacing:-.015em}
+#copied-entry #open-copy{display:grid}
+.ranking .store-line:hover,.ranking #open-copy:hover{background:var(--wash);color:inherit}
+.rank{color:var(--muted);font-size:1rem}
+.app-id,.purpose,.by{padding-right:1.05rem}
+.app-id{font-size:clamp(1.12rem,1.57vw,1.4rem);letter-spacing:-.026em;font-weight:600}
+.go,.more .text-link{color:var(--blue);text-decoration:underline;text-underline-offset:.17em}
+.store-line:hover .go{text-decoration-thickness:2px}
+.store-line small{display:block;color:var(--muted);letter-spacing:-.01em;font-weight:400;margin-top:.17rem;font-size:.92rem}
+.app-id small{color:var(--blue)}
+.audience{font-weight:500}
+#copied-entry #open-copy{background:#e6ecff}
+#copied-entry #open-copy span:first-child{font:inherit;font-size:1rem;letter-spacing:0;padding:0}
+.more{padding:1rem 0;align-items:center}
+.more>*{line-height:2.3rem}
+.more a{margin-left:auto}
+.reuse{border-top:1px solid;margin-top:1.55rem;padding-top:clamp(2.4rem,4vw,4.5rem)}
+.reuse h3{font-size:clamp(1.9rem,3vw,2.7rem);text-wrap:balance}
+.reuse .copy-actions{gap:1.1rem;font-size:1.03rem}
+.closing{margin-top:clamp(2.8rem,6vw,5rem);border-top:2px solid;padding-top:clamp(2.8rem,6vw,5rem)}
+.closing h2{font-size:clamp(3.25rem,6.4vw,5.5rem);line-height:1.01;max-width:17.3ch;letter-spacing:-.045em;text-wrap:balance}
+.closing>div{display:flex;justify-content:space-between;align-items:flex-start;gap:1.7rem;margin-top:2rem}
+.closing p{max-width:33em;font-size:1.31rem;line-height:1.38;letter-spacing:-.02em}
+.closing button{flex-shrink:0}
+#tool{width:min(33rem,93%);padding:1.68rem 2rem}
+#tool h2{margin:.75rem 1.5rem .28rem 0}
+#app-credit{font-size:.96rem;color:var(--muted);margin-bottom:1.16rem}
+#related{align-items:center;justify-content:flex-start;background:var(--wash);padding:.48rem .8rem;gap:0 .55rem;margin-bottom:1.05rem;font-size:1rem}
+#related button{min-height:2rem}
+#ex-sub{font-size:1rem;margin:.35rem 0 0}
+#ex-total{font-size:2.05rem;line-height:1.15}
+#ex-table table{margin-top:.92rem}
+#ex-table td,#ex-table th{font-size:1rem;padding:.64rem .4rem .64rem 0}
+#ex-table td:last-child,#ex-table th:last-child{padding-right:0}
+#example details.inspector{border-top:1px solid var(--rule);margin-top:1.16rem}
+#example summary,.mock .inspector summary{padding:1rem 0}
+#example details[open] dl{padding-bottom:1rem}
+.pick>span{display:block;margin-bottom:.6rem;font-size:1rem}
+.pick>div{display:flex}
+.pick button{font-size:1rem;flex:1;border:1px solid var(--ink);padding:.5rem .23rem;min-height:2.8rem;margin-left:-1px}
+.pick button:first-child{margin-left:0}
+.pick button[aria-pressed=true]{background:var(--ink);color:white;text-decoration:underline;text-underline-offset:.2em}
+.tasks label{justify-content:start;cursor:pointer;min-height:2.75rem}
+.tasks input{width:1.15rem;height:1.15rem;flex:none;accent-color:var(--blue)}
+.tasks input:checked{outline-offset:3px}
+.mock-foot{border-top:1px solid var(--rule);padding-top:1.09rem}
+.mock-foot a{font-size:1rem}
+.mock-links{margin-bottom:1.15rem}
+.mock-head{margin-right:2rem}
+.reading .store{margin-top:1.9rem}
+.reading .store-line,.reading .closing p,.reading .departments button{font-family:var(--serif);letter-spacing:normal}
+.reading .store-head{border-top-width:1px}
+.reading .store-head h3{margin:0}
+.reading .store-columns,.reading .store-line{grid-template-columns:6% 35% 25% 20% 14%}
+.reading .purpose,.reading .store-columns span:nth-child(3){display:none}
+.reading .store .app-id{letter-spacing:normal;font-size:1.17rem}
+.reading .departments{gap:.1rem 1rem}
+.reading .reuse{margin-top:.8rem}
+.reading .closing{border-top-width:1px;margin-top:2.3rem;padding-top:2.3rem}
+.reading .closing>div{display:block;margin-top:0}
+.reading .closing p{margin-bottom:1rem;font-size:inherit}
+.reading .closing h2{max-width:none}
+@media(max-width:76rem){
+ .topbar{gap:1.34rem}
+ .main-nav{gap:1.4rem}
+ .introduction{grid-template-columns:38.7% 36.3% 25%}
+ .introduction .explore .btn{padding-inline:.94rem;font-size:1rem}
+ .store-line{font-size:1.035rem}
+}
+@media(max-width:69rem){
+ .topbar{gap:1.14rem}
+ .main-nav{gap:1.04rem}
+ .introduction .explore .btn{padding-inline:.8rem;font-size:.98rem}
+ .store-line small{font-size:.89rem}
+ .store-columns,.store-line{grid-template-columns:4.5% 26% 29.5% 18% 13% 9%}
+ .departments{gap:.1rem 1.12rem}
+}
+@media(max-width:60rem){
+ .topbar{gap:1rem}
+ .main-nav{gap:.85rem}
+ .introduction{grid-template-columns:47% 53%}
+ .introduction .explore{grid-column:1;justify-self:start;align-items:flex-start;gap:.65rem}
+ .introduction .explore .btn{font-size:1rem;padding-inline:1.05rem}
+ .store-columns,.store-line{grid-template-columns:6% 35% 25% 20% 14%}
+ .purpose,.store-columns span:nth-child(3){display:none}
+ .closing p{font-size:1.16rem}
+}
+@media(max-width:52rem){
+ .store-nav{gap:0 1rem}
+ .store-nav #visible-count{padding-block:.35rem}
+ .store-line small{font-size:.92rem}
+ .store-head h3{font-size:1.42rem}
+ .store-head span{font-size:.9rem}
+}
+@media(max-width:43rem){
+ .topbar{gap:1.2rem}
+ .introduction .explore{flex-direction:row;gap:.68rem 1rem;align-items:center;flex-wrap:wrap;font-size:.96rem}
+ .introduction .explore .btn{padding-inline:.9rem;font-size:.96rem}
+ .samples{margin-top:2.1rem}
+ .samples .card-link{justify-content:start}
+ .samples .card-link span{display:block;letter-spacing:-.02em;line-height:1.21;padding:.7rem .15rem 0;max-width:9em;text-wrap:balance}
+ .reading .samples .card-link span{max-width:none;padding:0}
+ .store{margin-top:1.9rem}
+ .store-head{border-top:3px solid;padding-block:1rem;gap:.3rem}
+ .store-nav{display:block;padding:.52rem 0}
+ .store-nav #visible-count{display:block;margin-top:.08rem;font-size:.89rem}
+ .departments,.reading .departments{gap:0 1.05rem}
+ .departments button{font-size:1rem;min-height:2.53rem}
+ .store-columns,.store-line,.reading .store-columns,.reading .store-line{grid-template-columns:9.5% 1fr 22%}
+ .store-columns{padding:.74rem 0;font-size:.89rem;align-items:start}
+ .store-columns span:nth-child(4),.go{display:none}
+ .store-line{padding:.91rem 0;row-gap:.25rem;align-items:baseline}
+ .rank{grid-column:1;grid-row:1;font-size:.92rem}
+ .app-id{grid-column:2;grid-row:1;font-size:1.13rem;color:var(--blue);padding-right:.4rem;line-height:1.22}
+ .app-id small{color:var(--muted)}
+ .audience{grid-column:3;grid-row:1;font-size:1.04rem}
+ .by{grid-column:2/4;grid-row:2;font-size:.94rem;padding:0}
+ .store-line .by small{display:inline;font-size:inherit;margin:0}
+ .by small:before{content:" · "}
+ .more{font-size:1rem;gap:.3rem .75rem}
+ .more>*{min-height:2.7rem}
+ .reuse .copy-actions{gap:.6rem 1rem}
+ .reuse h3{font-size:1.85rem}
+ .closing h2{font-size:clamp(2.3rem,9.35vw,3.37rem)}
+ .closing>div{display:block;margin-top:1.26rem}
+ .closing p{font-size:1.12rem;margin-bottom:1.52rem}
+ #tool{padding:1.25rem 1.12rem 1.42rem}
+ #tool h2{font-size:1.76rem;line-height:1.11}
+ #app-credit{font-size:.93rem}
+ #ex-total{font-size:1.78rem}
+ #ex-table td,#ex-table th,.pick button{font-size:.92rem}
+ .mock-foot{font-size:.88rem}
+}
+@media(max-width:24rem){
+ .topbar{gap:1rem}
+ .introduction .explore{font-size:.94rem;column-gap:.85rem}
+ .introduction .explore .btn{font-size:.925rem;padding-inline:.76rem}
+ .reading .store .app-id{font-size:1.06rem}
+ #ex-table td,#ex-table th,.pick button{font-size:.85rem}
+ #ex-table td:first-child{max-width:5.1rem}
+ #tool .mock-result output{font-size:1.65rem}
+ .departments{column-gap:.94rem}
+ .store-line .app-id{font-size:1.045rem}
+}
+
+#store, #copied-entry, #reuse{scroll-margin-top:1rem}
+.store-head span,.reading .store-head span{text-wrap:pretty}
+#apps .chapter-text button{display:inline;background:transparent;white-space:nowrap;line-height:inherit}
+@media(max-width:43rem){
+ .explore .text-link{min-height:2.65rem}
+ .hero .pitch{text-wrap:pretty}
+ .samples .card-link span{font-weight:500}
+ .ranking .store-line .app-id{text-decoration:underline;text-underline-offset:.16em}
+ .ranking .store-line .app-id small{display:block;width:fit-content}
+}
+@media(max-width:22rem){
+ .introduction .explore{gap:.1rem .9rem}
+ .explore .text-link{font-size:1rem}
+ .card-link span{font-size:.8rem}
+}
+/* Subscription examples. The list is optional and local to this page. */
+.bill-scope{margin-top:clamp(2.6rem,4vw,4.2rem)}
+.bill-table{width:100%;margin:0;border-top:4px solid var(--ink);border-bottom:1.5px solid var(--ink);table-layout:fixed}
+.bill-table th,.bill-table td{text-align:left;vertical-align:top;border:none;padding:1.26rem 0}
+.bill-table tr+tr{border-top:1px solid var(--rule)}
+.bill-table thead{border-bottom:1px solid}
+.bill-table thead th{font-size:1.02rem;color:var(--ink);padding:.92rem 0}
+.bill-table thead th:last-child{color:var(--blue);font-weight:600}
+.bill-table th:first-child{width:39.5%;padding-right:1.4rem}
+.bill-table tbody th{font-size:clamp(1.22rem,1.64vw,1.45rem);font-weight:600;line-height:1.22;letter-spacing:-.029em;color:var(--ink)}
+.bill-table td{font-size:clamp(1.08rem,1.47vw,1.29rem);line-height:1.4;letter-spacing:-.014em;text-wrap:pretty}
+.bill-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.35rem 1.4rem}
+.bill-bar .text-link,.bill-bar a{padding:.62rem 0;min-height:2.75rem;font-size:1.065rem}
+#bill-controls,.bill-total .bill-bar:last-child{padding-top:.85rem}
+#bill-panel{padding-bottom:1.5rem}
+#bill-panel p,.bill-total p{max-width:47rem;font-size:1.05rem;line-height:1.45;margin-top:.63rem}
+#bill-panel h3:focus{outline:none}
+.bill-pick,.cost{display:flex;align-items:baseline;gap:.68rem;cursor:pointer;width:fit-content}
+.bill-pick{align-items:flex-start}
+.bill-pick input{flex:0 0 auto;accent-color:var(--blue);width:1.16rem;height:1.16rem;margin:.14em 0 .2rem}
+.bill-entry:has(input:checked) th{color:var(--blue)}
+.cost{margin:.87rem 0 0 1.8rem;letter-spacing:0;gap:.3rem;align-items:center;font-size:1rem;color:var(--ink);font-weight:400;white-space:nowrap}
+.cost input{border:1px solid var(--ink);background:white;width:clamp(7rem,10.5vw,10rem);min-width:0;min-height:2.55rem;padding:.45rem .38rem;font-variant-numeric:tabular-nums}
+.cost-issue{font-weight:400;font-size:.95rem;display:block;margin:.5rem 0 0 1.78rem;color:#a02315;letter-spacing:0}
+.bill-total{padding-top:1.3rem}
+#bill-dollars{font-variant-numeric:tabular-nums;color:var(--blue);font-size:clamp(1.6rem,3vw,2.75rem);font-weight:600;letter-spacing:-.035em;line-height:1.2;overflow-wrap:anywhere}
+#bill-chosen{font-weight:500}
+.reading .bill-scope{margin-top:1.6rem}
+.reading .bill-table{border-top-width:1px}
+.reading .bill-table tbody th,.reading .bill-table td{font-size:1.16rem;letter-spacing:0}
+.reading .bill-table th:first-child{padding-right:1rem}
+.reading .cost{margin-left:0}
+@media(max-width:60rem){
+ .bill-table th:first-child{width:38%;padding-right:1rem}
+ .cost{margin-left:0}
+ .bill-table thead th{font-size:1rem}
+}
+@media(max-width:43rem){
+ .bill-scope{margin-top:1.9rem}
+ .bill-table,.bill-table tbody,.bill-table tr,.bill-table th,.bill-table td{display:block}
+ .bill-table{border-top-width:3px}
+ .bill-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .bill-table tr{padding:1.16rem 0}
+ .bill-table th:first-child,.reading .bill-table th:first-child{width:100%;padding:0}
+ .bill-table tbody th{font-size:1.24rem}
+ .bill-table td{font-size:1.065rem;padding:.53rem 0 0;line-height:1.39}
+ .bill-bar{gap:.12rem 1.22rem}
+ .bill-bar .text-link,.bill-bar a{font-size:1rem}
+ #bill-controls{padding-top:.55rem}
+ .cost{margin-left:1.78rem}
+ .cost input{width:min(40vw,10rem)}
+ .bill-total .bill-bar:first-child{display:grid;gap:.48rem}
+ .bill-pick{min-height:2rem}
+}
+
+#bill-title,.bill-entry,#bill-list-title{scroll-margin-top:1rem}
+#bill-title:focus,.bill-entry:focus{outline:none}
+@media(min-width:52.01rem) and (max-width:75rem){
+ .topbar .descriptor{max-width:12.2rem}
+ .topbar .main-nav{gap:.94rem}
+}
+
+
+/* The opening gives each headline a fixed number of lines. */
+.hero .rotor{position:relative}
+.hero #hero-title{font-size:min(5.72vw,5.06rem);line-height:1.01;letter-spacing:-.047em;white-space:nowrap;margin-left:-.045em}
+.hero #hero-title span{display:inline}
+#hero-title #tools-head{display:none}
+#hero-title .ending,.brief .ending{display:block}
+#hero-title .term,.brief .term{display:inline-block;color:var(--blue)}
+.cover-art{position:absolute;width:37%;right:-1.25%;top:clamp(4rem,6.45vw,5.75rem);pointer-events:none}
+.dek{width:59%;max-width:29em;font-size:clamp(1.225rem,1.89vw,1.75rem);line-height:1.3;letter-spacing:-.024em;margin:clamp(1.35rem,2.42vw,2.15rem) 0 0;text-wrap:pretty}
+.hero .rotor .explore{flex-flow:row wrap;align-items:center;justify-content:flex-start;margin-top:clamp(1.35rem,2.35vw,2.25rem);gap:.55rem 1.65rem;font-size:1.04rem}
+.rotor .pace{display:inline-flex;gap:0;align-items:center}
+.rotor .pace button{display:grid;place-items:center;width:2.6rem;height:2.65rem;color:var(--ink);background:transparent;padding:0;min-height:0;cursor:pointer}
+.rotor .pace button:hover{color:var(--blue);background:var(--wash)}
+.rotor .pace .pause span{display:block;width:.64rem;height:.84rem;border-inline:3.5px solid currentColor}
+.rotor .pace .pause.stopped span{border:0;border-top:7px solid transparent;border-bottom:7px solid transparent;border-left:11px solid currentColor;width:0;height:0}
+.rotor .pace .next svg{width:1.16rem;height:1.16rem}
+.reading .cover-art,.reading #hero-title #apps-head{display:none}
+.reading #hero-title #tools-head{display:block}
+.reading .hero #hero-title,.brief h2#plain-heading{font:bold clamp(2rem,4.5vw,2.79rem)/1.08 var(--serif);letter-spacing:-.032em;white-space:normal;margin:2.2rem 0 1.25rem}
+.reading .hero .dek{width:100%;font:inherit;max-width:none;letter-spacing:0;margin:0}
+.reading .hero .rotor .explore{font:inherit;margin-top:1.12rem}
+#security{padding-block:clamp(2.6rem,4.5vw,4rem)}
+.app-bar,.control-line,.dates,.months,.demo-links{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.7rem 1.2rem}
+.payday .experiment{margin-top:clamp(2rem,3.2vw,3rem)}
+.app-bar{border-top:4px solid;border-bottom:1px solid;padding:1rem 0}
+.app-bar strong{font-size:clamp(1.05rem,1.6vw,1.35rem);font-weight:500;letter-spacing:-.016em;overflow-wrap:anywhere}
+.app-bar span,.requests p{font-size:.95rem;color:var(--muted)}
+.app-bar+#security-switch{border-top:0;border-bottom:1px solid var(--rule)}
+.control-line{padding-top:1.3rem;gap:1rem;margin-bottom:1.4rem}
+.control-line .choose,.dates,.reading .control-line .choose{display:flex;justify-content:start;flex-direction:row;border:none;padding:0;align-items:center;gap:.62rem 1.25rem;font-size:1.1rem;font-weight:500}
+.months{gap:0;justify-content:start}
+.control-line button{font-weight:400}
+[data-payday]{font-size:1rem;line-height:1.2;min-height:2.8rem;padding:.6rem 1.15rem;border:1px solid var(--ink);margin-right:-1px}
+[data-payday]:hover{background:var(--wash)}
+[data-payday][aria-pressed=true]{background:var(--ink);color:white;text-decoration:underline;text-underline-offset:.18em}
+.control-line button:focus-visible{outline:2px solid var(--blue);outline-offset:3px;z-index:1}
+.payday .views{gap:1.55rem}
+.payday .view{min-width:0}
+.payday .view :is(td,th):nth-child(2){text-align:right;padding-right:6%}
+.payday .view td{font-family:var(--sans);font-size:1.13rem;font-variant-numeric:tabular-nums;letter-spacing:-.018em}
+.payday .live td:last-child{font-weight:600}
+.payday .denied{min-height:10rem}
+.payday .outcome,.reading .payday .outcome{display:flex;flex-flow:row wrap;justify-content:space-between;align-items:baseline;gap:.52rem 1.2rem;padding:1.15rem 0 1.35rem}
+#explain-rule{color:var(--muted);font-variant-numeric:tabular-nums;font-size:1.04rem;margin-top:.24rem}
+#run-again{min-height:2.75rem;white-space:nowrap}
+.requests{border-block:1px solid var(--rule)}
+.requests summary{font-size:1.05rem;padding:.76rem 0}
+.requests p{max-width:none;margin:0 0 .86rem}
+#request-log{margin-bottom:1rem}
+#request-log li{border-top:1px solid var(--rule);display:grid;grid-template-columns:8% 42% 32% 18%;align-items:baseline;font-size:1rem;font-variant-numeric:tabular-nums;padding:.65rem 0}
+#request-log li span:last-child{text-align:right;font-weight:500}
+#request-log li span:first-child{color:var(--muted)}
+.demo-links{margin-top:1.25rem;font-size:1.05rem}
+.demo-links a{line-height:2.25rem}
+#apps .samples{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-start;gap:.18rem 1.4rem;margin:2.4rem 0 0;font-size:1.05rem}
+#apps .samples .text-only{display:inline}
+#apps .samples .card-link span{font:inherit;letter-spacing:inherit;display:inline;max-width:none;padding:.65rem 0}
+#apps .store{margin-top:1.55rem}
+.reading .payday .view td{font-family:var(--serif);font-size:1rem}
+.reading .app-bar{border-top-width:1px}
+.reading .payday .view-type{position:static}
+.reading .payday .views{gap:1.35rem}
+.reading .payday .view-header h3{margin-bottom:0}
+@media(max-width:68rem){
+ .control-line .choose,.dates{gap:.58rem .84rem}
+ .control-line button{padding-inline:.78rem}
+ .payday .view-type{position:static;margin-top:.38rem}
+ .payday .views{gap:1.2rem}
+ .payday .view td{font-size:1.03rem}
+}
+@media(max-width:52rem){
+ .dek{font-size:1.125rem}
+ .hero .rotor .explore{gap:.4rem 1.2rem;font-size:1rem}
+ .payday .view{padding:1rem .85rem .45rem}
+ .payday .view td{font-size:.97rem}
+ .payday .view th{font-size:.87rem}
+ .payday .view :is(td,th):nth-child(2){padding-right:4%}
+ .control-line .choose,.dates{width:100%;justify-content:space-between}
+}
+@media(max-width:43rem){
+ .hero{padding-block:1.65rem 2.2rem}
+ .hero #hero-title{font-size:8.69vw;line-height:1.065;letter-spacing:-.041em}
+ .hero #hero-title .opener{display:block}
+ .cover-art{width:16%;right:.6%;top:-.4vw}
+ .dek{font-size:clamp(1.08rem,4.5vw,1.28rem);line-height:1.38;margin:1.18rem 0 0;width:100%;max-width:28em}
+ .hero .rotor .explore,.reading .hero .rotor .explore{margin-top:1.25rem;gap:.44rem 1rem;font-size:1rem}
+ .hero .rotor .explore .btn{padding-inline:.9rem;min-height:2.98rem}
+ .reading .hero .rotor .explore .btn{padding:0}
+ .pace button{width:2rem}
+ .tools-rotation .term{display:block!important}
+ .reading .hero #hero-title,.brief h2#plain-heading{font-size:clamp(1.75rem,7.2vw,2.44rem);margin:1.65rem 0 1.08rem}
+ #security{padding-block:2.4rem}
+ .payday .chapter h2{margin-bottom:.88rem}
+ .payday .experiment{margin-top:1.8rem}
+ .app-bar{gap:.5rem;border-top-width:3px;padding-block:.84rem}
+ .app-bar strong{font-size:1.03rem}
+ .app-bar span{font-size:.89rem}
+ .control-line{padding-top:.95rem;margin-bottom:1.25rem;gap:.95rem}
+ .control-line .choose,.dates,.reading .control-line .choose{align-items:center;flex-direction:row;justify-content:space-between;font-size:1rem;gap:.43rem}
+ .months{width:auto;display:flex}
+ .control-line .roles{margin:0}
+ .payday .control-line button,.reading .payday .control-line button{font-size:.92rem;padding:.48rem .38rem;min-height:2.72rem}
+ .payday .control-line [data-payday],.reading .payday .control-line [data-payday]{min-width:5.3rem}
+ .payday .views,.reading .payday .views{display:grid;grid-template-columns:1fr;gap:1rem}
+ .payday .view,.reading .payday .view{padding:.8rem 0 0;position:relative}
+ .payday .view-header h3,.reading main .payday .view-header h3{font-size:1.24rem}
+ .payday .view-type,.reading .payday .view-type{position:absolute;top:.7rem;right:0;font-size:.895rem}
+ .payday .view td,.reading .payday .view td{font-size:1rem;padding-block:.52rem}
+ .payday .view th{padding:.62rem 0}
+ .payday .views .live{grid-row:1}
+ .payday .views .practice{grid-row:2}
+ .payday .denied{min-height:6.5rem}
+ .payday .outcome,.reading .payday .outcome{display:block;padding:.4rem 0 .75rem;font-size:1.05rem}
+ #explain-rule,.demo-links{font-size:1rem}
+ #request-log li{grid-template-columns:2.05rem 1fr auto;font-size:.96rem;gap:.15rem .48rem}
+ #request-log li span:nth-child(3){grid-row:2;grid-column:2;color:var(--muted)}
+ #request-log li span:last-child{grid-row:1;grid-column:3}
+ .demo-links{gap:.32rem .8rem;margin-top:.76rem}
+ .demo-links a{line-height:1.35;padding-block:.46rem}
+ #apps .samples{margin:1.45rem 0 0;gap:.2rem 1.18rem;font-size:1rem}
+ #apps .samples .text-only{flex-basis:100%}
+ #apps .samples .card-link span{padding:0}
+}
+@media(max-width:24rem){
+ .hero .rotor .explore{gap:.32rem .74rem;font-size:.94rem}
+ .hero .rotor .explore .btn{font-size:.935rem;padding:.68rem .81rem}
+ .payday .view-type,.reading .payday .view-type{position:static;margin-top:.2rem}
+ .payday .control-line button,.reading .payday .control-line button{font-size:.85rem;padding-inline:.14rem}
+ .app-bar strong{font-size:.95rem}
+ .payday .view-header h3{font-size:1.16rem}
+}
+.plain-dek,.reading .main-dek{display:none}
+.reading .plain-dek{display:block}
+.hero .rotor #hero-title #apps-head .ending{display:block}
+.hero .rotor #hero-title #tools-head .ending{display:block}
+.hero .rotor #hero-title #apps-head .term,.hero .rotor #hero-title #tools-head .term{display:inline-block;color:var(--blue)}
+.reading .hero .rotor #hero-title #apps-head{display:none}
+.reading .hero .rotor #hero-title #tools-head{display:block}
+.hero .rotor #hero-title #tools-head{display:none}
+.reading .hero .rotor #hero-title{font-size:clamp(1.8rem,4.3vw,2.725rem)}
+@media(max-width:43rem){
+ .hero .rotor #hero-title #apps-head .opener{display:block}
+ .hero .rotor #hero-title #apps-head{font-size:8.38vw;letter-spacing:-.047em}
+ .hero .rotor #hero-title #tools-head .term,.brief #plain-heading .term{display:block}
+ .reading .hero .rotor #hero-title{font-size:clamp(1.6rem,7.2vw,2.4rem)}
+ .hero .rotor .explore .pace{display:flex}
+ .hero .rotor .explore{gap:.4rem .73rem}
+ .hero .rotor .pace button{width:2.09rem}
+}
+@media(min-width:43.01rem) and (max-width:57rem){
+ .cover-art{top:5.6rem}
+}
+.plain-dek{display:none}
+.reading .plain-dek{display:block}
+#hero-title #apps-head .term{vertical-align:baseline}
+@media(max-width:43rem) {
+ .rotor button[data-access] .request-word{display:none}
+ .hero .rotor .explore .pace button{width:2.65rem;min-height:2.75rem}
+ .hero .rotor .explore{gap:.45rem .9rem}
+}
+@media(max-width:24rem){
+ .hero .rotor .explore{gap:.4rem .52rem}
+ .hero .rotor .explore .btn{padding-inline:.68rem}
+}
+@media(max-width:22rem){.hero .rotor .explore .pace{flex-basis:100%}}
+@media(max-width:52rem) and (min-width:43.01rem){
+ .cover-art{top:6rem}
+ .hero .rotor .explore .pace{flex-basis:100%}
+}
+
+@media(max-width:43rem){.rotor button[data-access]::first-letter{text-transform:uppercase}}
+
+/* Keep the access label and title legible side by side or stacked. */
+.payday .view-header{align-items:baseline;flex-wrap:wrap;gap:.28rem .65rem}
+.payday .view .view-header .view-type{position:static;margin:0;font-size:.95rem}
+.payday .view-header h3{margin:0}
+.payday .outcome>div{flex:1;min-width:min(100%,16rem)}
+#explain{max-width:42em}
+@media(max-width:43rem){
+ .hero .rotor .explore .text-link{min-height:2.75rem}
+ .payday .view .view-header .view-type{font-size:.9rem}
+ .hero .rotor #hero-title #apps-head{display:block;white-space:normal}
+ .hero .rotor #hero-title #apps-head .term{white-space:nowrap}
+}
+
+/* Launch edits (not part of the original design file) */
+/* The buttons under the first headline sit at the left, clear of the blue graphic, in every browser. */
+.hero .rotor .explore{justify-self:auto}
+/* Early-access form */
+dialog textarea{display:block;font:1.13rem/1.35 var(--sans);letter-spacing:inherit;color:inherit;padding:.82rem;margin:.4rem 0 1.1rem;border:1px solid;border-radius:0;width:100%;min-height:5.4rem;resize:vertical}
+textarea:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+dialog label .optional{font-weight:400;font-size:.92rem;color:var(--muted)}
+dialog .trap{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#send-error{color:#a02315;margin:0 0 1rem}
+dialog .btn[aria-disabled=true]{background:var(--muted);cursor:default}
+</style>
+</head>
+<body>
+<a class="skip" href="#intro">Skip to content</a>
+<header id="home">
+  <div class="wrap topbar">
+    <a href="#home" class="brand" aria-label="Inhouse home"><svg viewBox="0 0 235 52" aria-hidden="true"><g fill="currentColor" fill-rule="evenodd"><path d="M0 2h11.5v9H0ZM0 14h11.5v35H0Z"/><path transform="translate(15 0)" d="M0 14h11v4c2.7-3.4 6-4.9 10.5-4.9C29.9 13.1 34 18.1 34 27v22H22.5V28.7c0-4.3-1.65-6.3-5.15-6.3-3.7 0-5.85 2.6-5.85 7.3V49H0Z"/><path transform="translate(52.4 0)" d="M0 2h11.5v16c2.6-3.2 6-4.9 10-4.9C29.9 13.1 34 18.1 34 27v22H22.5V28.7c0-4.3-1.65-6.3-5.15-6.3-3.7 0-5.85 2.6-5.85 7.3V49H0Z"/><path transform="translate(88.5 0)" d="M18.5 13C29.6 13 37 20.1 37 31.5S29.6 50 18.5 50S0 42.9 0 31.5S7.4 13 18.5 13ZM18.5 21.6C14 21.6 11.5 25.1 11.5 31.5S14 41.4 18.5 41.4S25.5 37.9 25.5 31.5S23 21.6 18.5 21.6Z"/><path transform="translate(161.55 63) scale(-1 -1)" d="M0 14h11v4c2.7-3.4 6-4.9 10.5-4.9C29.9 13.1 34 18.1 34 27v22H22.5V28.7c0-4.3-1.65-6.3-5.15-6.3-3.7 0-5.85 2.6-5.85 7.3V49H0Z"/><path transform="translate(163.8 0)" d="M32.5 24.6h-10.6c-.2-2.6-2.2-4.1-5.6-4.1-3 0-4.8 1.1-4.8 2.9 0 5.45 22.1.7 22.1 14.9C33.6 46 27 50 16.8 50 6.8 50 .25 46.1 0 37.7h11.3c.4 3.2 2.6 4.7 6.15 4.7 3.4 0 5.1-1.2 5.1-3.2 0-5.7-21.85-.8-21.85-14.85C.7 17.35 7 13 16.7 13s15.5 3.9 15.8 11.6Z"/><path transform="translate(198.6 0)" d="M36 34.3H11c.5 4.9 3.4 7.6 8 7.6 3.3 0 5.55-1.55 6.4-3.55H36C34.3 45.55 27.75 50 18.7 50 7.2 50 0 42.6 0 31.6 0 20.7 7.55 13 18.25 13 29.8 13 36.65 20.5 36 34.3ZM11.2 27.8h13.9c-.4-4.2-2.9-6.95-6.8-6.95-3.95 0-6.35 2.15-7.1 6.95Z"/></g></svg><span>Inhouse</span></a>
+    <span class="descriptor">A private app store for your company</span>
+    <button id="nav-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Open navigation">Menu</button>
+    <nav class="main-nav" id="navigation" aria-label="Main">
+      <a href="#how">How it works</a><a href="#security">Security</a><a href="#apps">Apps</a><a href="#pricing">Pricing</a>
+    </nav>
+    <button class="edition" id="edition" type="button">Plain view</button>
+  </div>
+</header>
+<main id="intro">
+  <section class="wrap hero" aria-labelledby="hero-title">
+    <div class="rotor">
+      <h1 id="hero-title"><span id="apps-head" data-words="commission app|renewal tracker|sales forecast|pricing tool|expense tracker|hiring plan" aria-live="off"><span class="opener">Build your </span><span class="term">commission app</span> once. <span class="ending">Let everyone use it.</span></span><span class="tools-rotation" data-words="Claude|ChatGPT|Microsoft Copilot|Gemini" id="tools-head" aria-live="off"><span class="term">Claude</span> can build software. <span class="ending">How does everyone run it?</span></span></h1>
+      <div class="cover-art" aria-hidden="true"><svg viewBox="0 0 400 280" aria-hidden="true"><g transform="translate(200 223) rotate(-56.000)"><g class="leaf" style="--turn:-7.00deg"><rect x="-37.0" y="-208" width="74" height="244" rx="36" stroke="#fafaf7" stroke-width="4" fill="#103cce"/></g></g><g transform="translate(200 223) rotate(-45.818)"><g class="leaf" style="--turn:-5.73deg"><rect x="-37.0" y="-208" width="74" height="244" rx="36" stroke="#fafaf7" stroke-width="4" fill="#103cce"/></g></g><g transform="translate(200 223) rotate(-35.636)"><g class="leaf" style="--turn:-4.45deg"><rect x="-37.0" y="-208" width="74" height="244" rx="36" stroke="#fafaf7" stroke-width="4" fill="#103cce"/></g></g><g transform="translate(200 223) rotate(-25.455)"><g class="leaf" style="--turn:-3.18deg"><rect x="-37.0" y="-208" width="74" height="244" rx="36" stroke="#fafaf7" stroke-width="4" fill="#103cce"/></g></g><g transform="translate(200 223) rotate(-15.273)"><g class="leaf" style="--turn:-1.91deg"><rect x="-37.0" y="-208" width="74" height="244" rx="36" stroke="#fafaf7" stroke-width="4" fill="#103cce"/></g></g><g transform="translate(200 223) rotate(-5.091)"><g class="leaf" style="--turn:-0.64deg"><rect x="-37.0" y="-208" width="74" height="244" rx="36" stroke="#fafaf7" stroke-width="4" fill="#103cce"/></g></g><g transform="translate(200 223) rotate(5.091)"><g class="leaf" style="--turn:0.64deg"><rect x="-37.0" y="-208" width="74" height="244" rx="36" stroke="#fafaf7" stroke-width="4" fill="#103cce"/></g></g><g transform="translate(200 223) rotate(15.273)"><g class="leaf" style="--turn:1.91deg"><rect x="-37.0" y="-208" width="74" height="244" rx="36" stroke="#fafaf7" stroke-width="4" fill="#103cce"/></g></g><g transform="translate(200 223) rotate(25.455)"><g class="leaf" style="--turn:3.18deg"><rect x="-37.0" y="-208" width="74" height="244" rx="36" stroke="#fafaf7" stroke-width="4" fill="#103cce"/></g></g><g transform="translate(200 223) rotate(35.636)"><g class="leaf" style="--turn:4.45deg"><rect x="-37.0" y="-208" width="74" height="244" rx="36" stroke="#fafaf7" stroke-width="4" fill="#103cce"/></g></g><g transform="translate(200 223) rotate(45.818)"><g class="leaf" style="--turn:5.73deg"><rect x="-37.0" y="-208" width="74" height="244" rx="36" stroke="#fafaf7" stroke-width="4" fill="#103cce"/></g></g><g transform="translate(200 223) rotate(56.000)"><g class="leaf" style="--turn:7.00deg"><rect x="-37.0" y="-208" width="74" height="244" rx="36" stroke="#fafaf7" stroke-width="4" fill="#103cce"/><circle cx="0" cy="-183" r="6.5" fill="#fafaf7"/><circle cx="0" cy="-163" r="6.5" fill="#fafaf7"/><circle cx="0" cy="-143" r="6.5" fill="#fafaf7"/></g></g></svg></div>
+      <p class="dek main-dek">Build with Claude or ChatGPT. Publish to Inhouse. We connect your data and run the app behind your company sign-in. Each person sees only what they’re allowed to see.</p><p class="dek plain-dek">Publish to Inhouse. Your team signs in with work accounts and opens the same app whenever they need it. We connect your data and check access every time.</p>
+      <div class="explore"><a class="btn" href="#security">Try the demo</a><button class="text-link" data-access><span class="request-word">Request </span>early access</button>
+    <div class="pace" role="group" aria-label="Headline controls">
+      <button class="pause" type="button" aria-label="Pause headlines" title="Pause headlines"><span aria-hidden="true"></span></button>
+      <button class="next" type="button" aria-label="Show next headline" title="Show next headline"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M1 8h13M8 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></button>
+    </div></div>
+    </div>
+  </section>
+  <section id="security" class="wrap block payday" aria-labelledby="payday-title">
+    <div class="chapter">
+      <h2 id="payday-title">One link for every payday.</h2>
+      <p class="chapter-text">Dot built a commission calculator in Claude. Now every rep can check their pay without asking Dot. Run March twice, then try April or open the same link as someone else.</p>
+    </div>
+    <div class="experiment" id="payday">
+      <div class="app-bar"><strong id="shared-path">paper-moon.example/apps/commissions</strong><span>Demo with fictional data</span></div>
+      <div id="security-switch" hidden>
+          <span>Test both versions</span>
+          <div class="period-buttons" role="group" aria-label="Select the app to test">
+            <button aria-pressed="true" data-period="month">Monthly original</button>
+            <button aria-pressed="false" data-period="quarter">Quarterly copy</button>
+          </div>
+        </div>
+
+      <div class="control-line">
+        <div class="choose"><span id="role-title">Open as</span>
+          <div class="roles" role="group" aria-labelledby="role-title">
+            <button data-role="sales" aria-pressed="true">Sales rep</button>
+            <button data-role="finance" aria-pressed="false">Finance</button>
+            <button data-role="former" aria-pressed="false">Former employee</button>
+          </div>
+        </div>
+        <div class="dates" id="paydays"><span id="which-month">Payday</span>
+          <div class="months" role="group" aria-labelledby="which-month">
+            <button data-payday="March" aria-pressed="true">March</button>
+            <button data-payday="April" aria-pressed="false">April</button>
+          </div>
+        </div>
+      </div>
+      <div class="views">
+        <section class="view practice" aria-labelledby="ai-head">
+          <div class="view-header"><h3 id="ai-head">Your coding AI</h3><div class="view-type">Practice data</div></div>
+          <table aria-label="Practice rows for development">
+            <thead><tr><th>Rep</th><th>Sales</th><th>Commission</th></tr></thead>
+            <tbody><tr><td>Test 01</td><td>$2,000</td><td>$100</td></tr><tr><td>Test 02</td><td>$4,000</td><td>$200</td></tr><tr><td>Test 03</td><td>$6,000</td><td>$300</td></tr></tbody>
+          </table>
+        </section>
+        <section class="view live" aria-labelledby="cow-head" id="employee">
+          <div class="view-header"><h3 id="cow-head">The published app</h3><div class="view-type" id="access-label">Kit Kite · March</div></div>
+          <table aria-label="Company rows for the signed-in user" id="real-rows">
+            <thead><tr><th>Rep</th><th>Sales</th><th>Commission</th></tr></thead>
+            <tbody><tr><td>Kit Kite</td><td>$49,000</td><td>$2,450</td></tr><tr hidden><td>Max Map</td><td></td><td></td></tr><tr hidden><td>Ray Red</td><td></td><td></td></tr></tbody>
+          </table>
+          <div class="denied" hidden><strong>Access ended</strong><span>This company account is closed.</span></div>
+        </section>
+      </div>
+      <div class="outcome">
+        <div><p id="explain" role="status"></p><p id="explain-rule"></p></div>
+        <button type="button" id="run-again" class="text-link">Run again</button>
+      </div>
+      <details class="requests">
+        <summary><span id="requests-heading">Sample request log</span><span class="fold" aria-hidden="true">+</span></summary>
+        <p>Latest six requests in this demo. Inhouse checks the signed-in person’s permissions each time the app asks for data.</p>
+        <ol id="request-log" aria-label="Simulated requests, newest first"></ol>
+      </details>
+      <div class="demo-links"><a href="#reuse" id="from-demo">Inspect the formula or make a copy</a><a href="#apps">Try 18 sample apps</a></div>
+    </div>
+  </section>
+  <section class="wrap block process" id="how">
+    <div class="chapter">
+      <h2>How it works</h2>
+      <p class="chapter-text">Close the chat. The app keeps running. Every app you publish uses the same company sign-in, data connections and access rules.</p>
+    </div>
+    <div class="example">
+      <ol class="procedure">
+        <li><strong>We prepare your data.</strong> We connect your systems and files, then label each field with its meaning, its owner and who can see it.</li>
+        <li><strong>Use your own coding AI.</strong> It gets field names, labels and practice rows. Inhouse never sends it a real record.</li>
+        <li><strong>Publish once.</strong> One command puts the app in your private directory. It runs in your cloud or ours. Share the link with your team.</li>
+        <li><strong>Run it again.</strong> Coworkers use their company accounts. Inhouse checks each data request and logs it. With the same sales and the same rule, a rep gets the same payout every time.</li>
+      </ol>
+      <figure class="definition">
+        <figcaption>Sample data definition</figcaption>
+        <h3>Eligible sales</h3>
+        <dl>
+          <div><dt>Source</dt><dd>Accounting records</dd></div>
+          <div><dt>Definition</dt><dd>Paid invoices less refunds</dd></div>
+          <div><dt>Owner</dt><dd>Finance</dd></div>
+          <div><dt>Access</dt><dd>Reps see their own sales. Finance sees the team.</dd></div>
+        </dl>
+      </figure>
+    </div>
+      <div class="answers">
+        <details><summary>What if someone forwards the link?<span class="fold" aria-hidden="true">+</span></summary><p>The link tells people where to go. Their work account determines what they can see. Forwarding the link doesn’t pass along your access.</p></details>
+        <details class="origin"><summary>Who prepares our data?<span class="fold" aria-hidden="true">+</span></summary><p>We do. We connect your systems and files, from accounting to product usage. You decide what each number means and who can see it.</p></details>
+        <details><summary>What could we replace?<span class="fold" aria-hidden="true">+</span></summary><p>Start with the subscriptions and spreadsheets around your customer database or accounting system. Keep those core systems. You can also build the tool that never got a budget.</p></details>
+        <details><summary>Who controls the commission formula?<span class="fold" aria-hidden="true">+</span></summary><p>Weekly use tells you what’s popular. In this example, Finance owns the official calculation. Other teams can use it without changing it. Calculations can run in sequence, and Inhouse includes ready-made sequences to start from.</p></details>
+        <details><summary>Where does Inhouse run?<span class="fold" aria-hidden="true">+</span></summary><p>Inhouse can run in your own cloud account or ours. Either way, the coding AI gets the field names, labels and practice rows.</p></details>
+        <details><summary>What if an app asks for someone else’s data?<span class="fold" aria-hidden="true">+</span></summary><p>Apps hold no passwords or keys. Inhouse checks the signed-in person’s permissions and returns only the rows they’re cleared to see. Each request goes in the log.</p></details>
+        <details><summary>What happens when someone leaves?<span class="fold" aria-hidden="true">+</span></summary><p>Access ends when their company account does. There’s no separate Inhouse password to cancel.</p></details>
+      </div>
+  </section>
+
+  <section id="apps" class="wrap block" aria-labelledby="shop-title">
+    <div class="chapter">
+      <h2 id="shop-title">Your company’s private app store.</h2>
+      <p class="chapter-text">At Paper Moon, Finance published a <button class="text-link" data-demo="renew">renewal calendar</button>. IT copied it, added sign-in data and found 108 <button class="text-link" data-demo="seats">unused seats</button> with nine days left to cancel.</p>
+    </div>
+    <div class="samples" role="group" aria-label="Try an example app">
+      <span class="text-only">Try an example</span>
+      <button class="card-link" data-demo="commission" aria-label="What’s my commission? Try Commissions"><span>What’s my commission?</span></button><button class="card-link" data-demo="deal" aria-label="Can I offer 15% off? Try Discount check"><span>Can I offer 15% off?</span></button><button class="card-link" data-demo="renew" aria-label="What renews next? Try Renewal calendar"><span>What renews next?</span></button>
+    </div>
+    <div class="store" id="store" tabindex="-1">
+      <div class="store-head">
+        <h3>Paper Moon Co.</h3>
+        <span>Fictional company and usage figures.</span>
+      </div>
+      <div class="store-nav">
+        <div class="departments" role="group" aria-label="Filter examples by builder’s team or by origin">
+          <button data-filter="All" aria-pressed="true">All apps</button><button data-filter="Finance" aria-pressed="false">Finance</button><button data-filter="Sales" aria-pressed="false">Sales</button><button data-filter="Operations" aria-pressed="false">Operations</button><button data-filter="People" aria-pressed="false">People</button><button data-filter="IT" aria-pressed="false">IT</button><button data-filter="Copies" aria-pressed="false">Copies</button>
+        </div>
+        <span id="visible-count" role="status">6 of 18 apps</span>
+      </div>
+      <div class="store-columns" aria-hidden="true"><span>#</span><span>App</span><span>What it does</span><span>Owner</span><span>Weekly users</span><span></span></div>
+      <ol class="ranking" aria-label="Apps ranked by weekly users">
+        <li>
+         <button type="button" class="store-line" data-demo="commission" aria-label="1. Commissions. Check your next payout. Owned by Dot Dash in Finance. 156 weekly users.">
+          <span class="rank">1</span>
+          <span class="app-id">Commissions</span>
+          <span class="purpose">Check your next payout</span>
+          <span class="by">Dot Dash <small>Finance</small></span>
+          <span class="audience">156</span>
+          <span class="go">Open</span>
+         </button>
+        </li>
+        <li>
+         <button type="button" class="store-line" data-demo="renew" aria-label="2. Renewal calendar. Catch the deadline to cancel a contract. Owned by Dot Dash in Finance. 93 weekly users.">
+          <span class="rank">2</span>
+          <span class="app-id">Renewal calendar</span>
+          <span class="purpose">Catch the deadline to cancel a contract</span>
+          <span class="by">Dot Dash <small>Finance</small></span>
+          <span class="audience">93</span>
+          <span class="go">Open</span>
+         </button>
+        </li>
+        <li>
+         <button type="button" class="store-line" data-demo="away" aria-label="3. Who’s out?. Check who’s away before booking a meeting. Owned by Bea Bell in People. 86 weekly users.">
+          <span class="rank">3</span>
+          <span class="app-id">Who’s out?</span>
+          <span class="purpose">Check who’s away before booking a meeting</span>
+          <span class="by">Bea Bell <small>People</small></span>
+          <span class="audience">86</span>
+          <span class="go">Open</span>
+         </button>
+        </li>
+        <li>
+         <button type="button" class="store-line" data-demo="coverage" aria-label="4. Support coverage. Spot a short shift before it starts. Owned by Jo Jet in Operations. 68 weekly users. Adapted from Who’s out?.">
+          <span class="rank">4</span>
+          <span class="app-id">Support coverage<small>From Who’s out?</small></span>
+          <span class="purpose">Spot a short shift before it starts</span>
+          <span class="by">Jo Jet <small>Operations</small></span>
+          <span class="audience">68</span>
+          <span class="go">Open</span>
+         </button>
+        </li>
+        <li>
+         <button type="button" class="store-line" data-demo="deal" aria-label="5. Discount check. See how far you can cut the price. Owned by Max Map in Sales. 61 weekly users.">
+          <span class="rank">5</span>
+          <span class="app-id">Discount check</span>
+          <span class="purpose">See how far you can cut the price</span>
+          <span class="by">Max Map <small>Sales</small></span>
+          <span class="audience">61</span>
+          <span class="go">Open</span>
+         </button>
+        </li>
+        <li>
+         <button type="button" class="store-line" data-demo="seats" aria-label="6. Unused seats. Find licenses to cut before renewal. Owned by Pip Page in IT. 59 weekly users. Adapted from Renewal calendar.">
+          <span class="rank">6</span>
+          <span class="app-id">Unused seats<small>From Renewal calendar</small></span>
+          <span class="purpose">Find licenses to cut before renewal</span>
+          <span class="by">Pip Page <small>IT</small></span>
+          <span class="audience">59</span>
+          <span class="go">Open</span>
+         </button>
+        </li>
+        <li hidden>
+         <button type="button" class="store-line" data-demo="expenses" aria-label="7. Expense check. Know whether you need a receipt. Owned by Lou Loop in Finance. 52 weekly users.">
+          <span class="rank">7</span>
+          <span class="app-id">Expense check</span>
+          <span class="purpose">Know whether you need a receipt</span>
+          <span class="by">Lou Loop <small>Finance</small></span>
+          <span class="audience">52</span>
+          <span class="go">Open</span>
+         </button>
+        </li>
+        <li hidden>
+         <button type="button" class="store-line" data-demo="quote" aria-label="8. Quote builder. Turn an approved price into installments. Owned by Wes West in Operations. 49 weekly users. Adapted from Discount check.">
+          <span class="rank">8</span>
+          <span class="app-id">Quote builder<small>From Discount check</small></span>
+          <span class="purpose">Turn an approved price into installments</span>
+          <span class="by">Wes West <small>Operations</small></span>
+          <span class="audience">49</span>
+          <span class="go">Open</span>
+         </button>
+        </li>
+        <li hidden>
+         <button type="button" class="store-line" data-demo="travel" aria-label="9. Trip budget. Check a trip against the travel allowance. Owned by Wes West in Operations. 44 weekly users.">
+          <span class="rank">9</span>
+          <span class="app-id">Trip budget</span>
+          <span class="purpose">Check a trip against the travel allowance</span>
+          <span class="by">Wes West <small>Operations</small></span>
+          <span class="audience">44</span>
+          <span class="go">Open</span>
+         </button>
+        </li>
+        <li hidden>
+         <button type="button" class="store-line" data-demo="forecast" aria-label="10. Sales forecast. See which deal gets you to quota. Owned by Max Map in Sales. 42 weekly users.">
+          <span class="rank">10</span>
+          <span class="app-id">Sales forecast</span>
+          <span class="purpose">See which deal gets you to quota</span>
+          <span class="by">Max Map <small>Sales</small></span>
+          <span class="audience">42</span>
+          <span class="go">Open</span>
+         </button>
+        </li>
+        <li hidden>
+         <button type="button" class="store-line" data-demo="late" aria-label="11. Collections. See which customers owe the most. Owned by Kit Kite in Sales. 35 weekly users.">
+          <span class="rank">11</span>
+          <span class="app-id">Collections</span>
+          <span class="purpose">See which customers owe the most</span>
+          <span class="by">Kit Kite <small>Sales</small></span>
+          <span class="audience">35</span>
+          <span class="go">Open</span>
+         </button>
+        </li>
+        <li hidden>
+         <button type="button" class="store-line" data-demo="start" aria-label="12. New hire checklist. Get a new colleague ready for Monday. Owned by Bea Bell in People. 31 weekly users.">
+          <span class="rank">12</span>
+          <span class="app-id">New hire checklist</span>
+          <span class="purpose">Get a new colleague ready for Monday</span>
+          <span class="by">Bea Bell <small>People</small></span>
+          <span class="audience">31</span>
+          <span class="go">Open</span>
+         </button>
+        </li>
+        <li hidden>
+         <button type="button" class="store-line" data-demo="handoff" aria-label="13. Customer handoff. See what’s missing before kickoff. Owned by Sal Sun in Operations. 28 weekly users.">
+          <span class="rank">13</span>
+          <span class="app-id">Customer handoff</span>
+          <span class="purpose">See what’s missing before kickoff</span>
+          <span class="by">Sal Sun <small>Operations</small></span>
+          <span class="audience">28</span>
+          <span class="go">Open</span>
+         </button>
+        </li>
+        <li hidden>
+         <button type="button" class="store-line" data-demo="queue" aria-label="14. Support queue. Find tickets close to a missed reply. Owned by Jo Jet in Operations. 26 weekly users.">
+          <span class="rank">14</span>
+          <span class="app-id">Support queue</span>
+          <span class="purpose">Find tickets close to a missed reply</span>
+          <span class="by">Jo Jet <small>Operations</small></span>
+          <span class="audience">26</span>
+          <span class="go">Open</span>
+         </button>
+        </li>
+        <li hidden>
+         <button type="button" class="store-line" data-demo="calls" aria-label="15. Overdue follow-up. Prioritize the first customer call. Owned by Sal Sun in Operations. 23 weekly users. Adapted from Collections.">
+          <span class="rank">15</span>
+          <span class="app-id">Overdue follow-up<small>From Collections</small></span>
+          <span class="purpose">Prioritize the first customer call</span>
+          <span class="by">Sal Sun <small>Operations</small></span>
+          <span class="audience">23</span>
+          <span class="go">Open</span>
+         </button>
+        </li>
+        <li hidden>
+         <button type="button" class="store-line" data-demo="cash" aria-label="16. Cash runway. Test a change in monthly spending. Owned by Lou Loop in Finance. 16 weekly users.">
+          <span class="rank">16</span>
+          <span class="app-id">Cash runway</span>
+          <span class="purpose">Test a change in monthly spending</span>
+          <span class="by">Lou Loop <small>Finance</small></span>
+          <span class="audience">16</span>
+          <span class="go">Open</span>
+         </button>
+        </li>
+        <li hidden>
+         <button type="button" class="store-line" data-demo="hiring" aria-label="17. Hiring plan. See how hiring changes cash runway. Owned by Bea Bell in People. 12 weekly users. Adapted from Cash runway.">
+          <span class="rank">17</span>
+          <span class="app-id">Hiring plan<small>From Cash runway</small></span>
+          <span class="purpose">See how hiring changes cash runway</span>
+          <span class="by">Bea Bell <small>People</small></span>
+          <span class="audience">12</span>
+          <span class="go">Open</span>
+         </button>
+        </li>
+        <li hidden>
+         <button type="button" class="store-line" data-demo="leaving" aria-label="18. Last day checklist. Coordinate equipment returns and handoffs. Owned by Pip Page in IT. 8 weekly users. Adapted from New hire checklist.">
+          <span class="rank">18</span>
+          <span class="app-id">Last day checklist<small>From New hire checklist</small></span>
+          <span class="purpose">Coordinate equipment returns and handoffs</span>
+          <span class="by">Pip Page <small>IT</small></span>
+          <span class="audience">8</span>
+          <span class="go">Open</span>
+         </button>
+        </li>
+        <li id="copied-entry" hidden><a class="store-line" id="open-copy" href="#reuse">
+          <span class="rank">19</span>
+          <span class="app-id">Quarterly commissions<small>From Commissions</small></span>
+          <span class="purpose">See all three months together</span>
+          <span class="by">Kit Kite <small>Sales</small></span><span class="audience">New</span><span class="go">Open</span>
+        </a></li>
+      </ol>
+      <div class="more"><button id="expand" class="text-link" aria-expanded="false">Show all 18 apps</button><a href="#reuse" id="copy-route">Try making a copy</a></div>
+    </div>
+    <div class="reuse" id="reuse">
+      <div class="reuse-copy">
+        <h3>Can I get this by quarter?</h3>
+        <p>Kit in Sales wants three months on one screen. Make a copy of Dot’s commission calculator and change the time period. Finance still owns the formula.</p>
+        <a href="#reuse" class="inspect-link">Inspect Dot’s original</a>
+        <p class="aside-note">Inspection and copying are design previews.</p>
+      </div>
+
+      <div class="ledger">
+        <div class="ledger-head">
+          <span> <strong id="sheet-title">Commissions</strong></span>
+          <span class="view-tag" id="view-tag">Original</span>
+        </div>
+        <div class="ledger-body">
+          <div id="switch-sheet" hidden role="group" aria-label="Compare the app and its copy">
+            <button aria-pressed="true" data-period="month">Monthly original</button>
+            <button aria-pressed="false" data-period="quarter">Quarterly copy</button>
+          </div>
+          <div class="authors" id="authors">Dot Dash · Finance</div>
+          <div class="payout"><span id="kit-period">Kit’s March commission</span><output id="kit-pay">$2,450</output></div>
+          <div id="quarter-detail" hidden>
+            <div><span>Jan</span><strong id="jan-pay">$2,000</strong></div><div><span>Feb</span><strong id="feb-pay">$1,800</strong></div><div><span>Mar</span><strong id="march-pay">$2,450</strong></div>
+          </div>
+          <div class="rule-line"><span>Finance’s formula</span><strong id="equation">$49,000 × 5%</strong></div>
+          <details class="inspector" id="inspector">
+            <summary>Inspect this app<span class="fold" aria-hidden="true">+</span></summary>
+            <dl>
+              <div><dt>Source app</dt><dd><span id="source-app">Original by Dot Dash</span><button type="button" id="back-to-month" class="plain" hidden>Open original</button></dd></div>
+              <div><dt>Data</dt><dd>Eligible sales from paid invoices, less refunds</dd></div>
+              <div><dt>Formula</dt><dd id="formula-text">Finance multiplies the rep’s eligible sales by 5%.</dd></div>
+              <div><dt>Visibility</dt><dd>Reps see their own pay. Finance sees the team.</dd></div>
+            </dl>
+          </details>
+          <button class="btn dark compact" id="make-copy">Make a quarterly copy</button>
+          <div class="copy-actions" hidden>
+            <a class="plain" href="#security" id="check-role">Test access</a>
+            <a class="plain" id="see-copy" href="#copied-entry">Find my copy</a>
+            <button class="plain" id="discard-copy">Reset example</button>
+          </div>
+          <p class="sheet-status" role="status" id="copy-status">Fictional example. Changes last until you reload.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="bill" class="wrap block" aria-labelledby="bill-title">
+    <div class="chapter">
+      <h2 id="bill-title" tabindex="-1">Stop renting software.</h2>
+      <p class="chapter-text">Keep the accounting system. Build the commission calculator. Once your team has a place to run it, which other subscriptions would you reconsider?</p>
+    </div>
+    <div class="bill-scope" id="bill-scope">
+      <div id="bill-panel" hidden>
+        <div class="bill-bar">
+          <h3 id="bill-list-title" tabindex="-1">Your software kill list</h3>
+          <button type="button" class="text-link" id="bill-exit">Back to examples</button>
+        </div>
+        <p>Pick subscriptions you’d reconsider. Add annual costs in whole dollars if you know them. Your list stays on this page until you reload.</p>
+      </div>
+      <table class="bill-table" aria-label="Software subscriptions and ideas your team could build">
+        <thead><tr><th scope="col">What you pay for</th><th scope="col">What your team could build</th></tr></thead>
+        <tbody id="bill-rows">
+          <tr class="bill-entry">
+            <th scope="row">
+              <span class="bill-name">Sales compensation</span>
+              <label class="bill-pick" hidden><input type="checkbox" aria-controls="cost-1" autocomplete="off">Sales compensation</label>
+              <label class="cost" id="cost-1" hidden><span>$</span><input type="text" inputmode="numeric" maxlength="15" autocomplete="off" aria-label="Annual spend on Sales compensation in whole US dollars" aria-describedby="issue-1"><span>per year</span></label>
+              <span id="issue-1" class="cost-issue" hidden>Use whole dollars, up to 12 digits.</span>
+            </th>
+            <td>Model a split deal that puts one rep over quota. See what each rep earns and how a partial refund next quarter would change both payouts.</td>
+          </tr>
+          <tr class="bill-entry">
+            <th scope="row">
+              <span class="bill-name">Business intelligence</span>
+              <label class="bill-pick" hidden><input type="checkbox" aria-controls="cost-2" autocomplete="off">Business intelligence</label>
+              <label class="cost" id="cost-2" hidden><span>$</span><input type="text" inputmode="numeric" maxlength="15" autocomplete="off" aria-label="Annual spend on Business intelligence in whole US dollars" aria-describedby="issue-2"><span>per year</span></label>
+              <span id="issue-2" class="cost-issue" hidden>Use whole dollars, up to 12 digits.</span>
+            </th>
+            <td>Trace a two-point margin drop all the way to the invoice. See how much came from discounts, how much from product mix and how much from freight.</td>
+          </tr>
+          <tr class="bill-entry">
+            <th scope="row">
+              <span class="bill-name">Customer success</span>
+              <label class="bill-pick" hidden><input type="checkbox" aria-controls="cost-3" autocomplete="off">Customer success</label>
+              <label class="cost" id="cost-3" hidden><span>$</span><input type="text" inputmode="numeric" maxlength="15" autocomplete="off" aria-label="Annual spend on Customer success in whole US dollars" aria-describedby="issue-3"><span>per year</span></label>
+              <span id="issue-3" class="cost-issue" hidden>Use whole dollars, up to 12 digits.</span>
+            </th>
+            <td>Flag the renewal at risk even though usage doubled. One team accounts for nearly every login, the executive sponsor left and two invoices are overdue.</td>
+          </tr>
+          <tr class="bill-entry">
+            <th scope="row">
+              <span class="bill-name">Forecasting</span>
+              <label class="bill-pick" hidden><input type="checkbox" aria-controls="cost-4" autocomplete="off">Forecasting</label>
+              <label class="cost" id="cost-4" hidden><span>$</span><input type="text" inputmode="numeric" maxlength="15" autocomplete="off" aria-label="Annual spend on Forecasting in whole US dollars" aria-describedby="issue-4"><span>per year</span></label>
+              <span id="issue-4" class="cost-issue" hidden>Use whole dollars, up to 12 digits.</span>
+            </th>
+            <td>Move your biggest renewal back 90 days. See which hires can still start on time while keeping three months of payroll in the bank.</td>
+          </tr>
+          <tr class="bill-entry" hidden>
+            <th scope="row">
+              <span class="bill-name">Contract management</span>
+              <label class="bill-pick" hidden><input type="checkbox" aria-controls="cost-5" autocomplete="off">Contract management</label>
+              <label class="cost" id="cost-5" hidden><span>$</span><input type="text" inputmode="numeric" maxlength="15" autocomplete="off" aria-label="Annual spend on Contract management in whole US dollars" aria-describedby="issue-5"><span>per year</span></label>
+              <span id="issue-5" class="cost-issue" hidden>Use whole dollars, up to 12 digits.</span>
+            </th>
+            <td>Give each contract owner a renewal brief with actual usage, negotiated price increases, the cost of doing nothing and the last day to walk away.</td>
+          </tr>
+          <tr class="bill-entry" hidden>
+            <th scope="row">
+              <span class="bill-name">Procurement</span>
+              <label class="bill-pick" hidden><input type="checkbox" aria-controls="cost-6" autocomplete="off">Procurement</label>
+              <label class="cost" id="cost-6" hidden><span>$</span><input type="text" inputmode="numeric" maxlength="15" autocomplete="off" aria-label="Annual spend on Procurement in whole US dollars" aria-describedby="issue-6"><span>per year</span></label>
+              <span id="issue-6" class="cost-issue" hidden>Use whole dollars, up to 12 digits.</span>
+            </th>
+            <td>Before buying 50 more licenses, see which teams have spares and whether combining orders across departments gets you a better rate.</td>
+          </tr>
+          <tr class="bill-entry" hidden>
+            <th scope="row">
+              <span class="bill-name">Project management</span>
+              <label class="bill-pick" hidden><input type="checkbox" aria-controls="cost-7" autocomplete="off">Project management</label>
+              <label class="cost" id="cost-7" hidden><span>$</span><input type="text" inputmode="numeric" maxlength="15" autocomplete="off" aria-label="Annual spend on Project management in whole US dollars" aria-describedby="issue-7"><span>per year</span></label>
+              <span id="issue-7" class="cost-issue" hidden>Use whole dollars, up to 12 digits.</span>
+            </th>
+            <td>Move a supplier’s delivery from Friday to Tuesday. See which customer deadlines slip and which jobs you could rearrange to keep your promises.</td>
+          </tr>
+          <tr class="bill-entry" hidden>
+            <th scope="row">
+              <span class="bill-name">Expense management</span>
+              <label class="bill-pick" hidden><input type="checkbox" aria-controls="cost-8" autocomplete="off">Expense management</label>
+              <label class="cost" id="cost-8" hidden><span>$</span><input type="text" inputmode="numeric" maxlength="15" autocomplete="off" aria-label="Annual spend on Expense management in whole US dollars" aria-describedby="issue-8"><span>per year</span></label>
+              <span id="issue-8" class="cost-issue" hidden>Use whole dollars, up to 12 digits.</span>
+            </th>
+            <td>Match each trip to a client contract, apply its reimbursement terms and catch the hotel nights your team paid for but forgot to bill.</td>
+          </tr>
+          <tr class="bill-entry" hidden>
+            <th scope="row">
+              <span class="bill-name">Performance management</span>
+              <label class="bill-pick" hidden><input type="checkbox" aria-controls="cost-9" autocomplete="off">Performance management</label>
+              <label class="cost" id="cost-9" hidden><span>$</span><input type="text" inputmode="numeric" maxlength="15" autocomplete="off" aria-label="Annual spend on Performance management in whole US dollars" aria-describedby="issue-9"><span>per year</span></label>
+              <span id="issue-9" class="cost-issue" hidden>Use whole dollars, up to 12 digits.</span>
+            </th>
+            <td>Build a review that follows an employee across teams. Match each goal to project results and feedback from the people who saw the work.</td>
+          </tr>
+          <tr class="bill-entry" hidden>
+            <th scope="row">
+              <span class="bill-name">Employee recognition</span>
+              <label class="bill-pick" hidden><input type="checkbox" aria-controls="cost-10" autocomplete="off">Employee recognition</label>
+              <label class="cost" id="cost-10" hidden><span>$</span><input type="text" inputmode="numeric" maxlength="15" autocomplete="off" aria-label="Annual spend on Employee recognition in whole US dollars" aria-describedby="issue-10"><span>per year</span></label>
+              <span id="issue-10" class="cost-issue" hidden>Use whole dollars, up to 12 digits.</span>
+            </th>
+            <td>Trace a renewal back to the people who saved it. Let the rep share a bonus with the engineer who fixed the outage and the trainer who rescued the rollout.</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="bill-bar" id="bill-controls">
+        <button class="text-link" id="bill-more" aria-expanded="false" aria-controls="bill-rows">Show 6 more examples</button>
+        <button class="text-link" id="bill-enter" aria-controls="bill-panel">Make a software kill list</button>
+      </div>
+      <div class="bill-total" id="bill-total" hidden>
+        <div class="bill-bar">
+          <h3>Annual spend to review</h3>
+          <output id="bill-dollars">$0</output>
+        </div>
+        <p id="bill-count" role="status">Select a subscription to start.</p>
+        <p id="bill-chosen"></p>
+        <p>Compare this amount with the cost of building, running and maintaining a replacement.</p>
+        <div class="bill-bar"><button class="text-link" id="bill-reset">Clear list</button><a href="#pricing">What Inhouse costs</a></div>
+      </div>
+    </div>
+  </section>
+  <section id="pricing" class="wrap block pricing">
+    <div class="chapter">
+      <h2>What Inhouse costs</h2>
+      <div>
+        <p class="chapter-text">Pay for the platform and for what runs. No seat fees, even if the whole company uses an app that one person built.</p>
+        <p>Keep your existing AI plan. There are no Inhouse AI credits to buy. We haven’t set rates yet.</p>
+      </div>
+    </div>
+    <div class="closing">
+      <h2>What have you already built?</h2>
+      <div>
+        <p>Think of the app you’d send to the whole company if you had a safe place to run it. We’re building Inhouse now. Our own team will use it first.</p>
+        <button class="btn" data-access>Request early access</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="wrap end">
+  <a href="#home" class="brand" aria-label="Inhouse home"><svg viewBox="0 0 235 52" aria-hidden="true"><g fill="currentColor" fill-rule="evenodd"><path d="M0 2h11.5v9H0ZM0 14h11.5v35H0Z"/><path transform="translate(15 0)" d="M0 14h11v4c2.7-3.4 6-4.9 10.5-4.9C29.9 13.1 34 18.1 34 27v22H22.5V28.7c0-4.3-1.65-6.3-5.15-6.3-3.7 0-5.85 2.6-5.85 7.3V49H0Z"/><path transform="translate(52.4 0)" d="M0 2h11.5v16c2.6-3.2 6-4.9 10-4.9C29.9 13.1 34 18.1 34 27v22H22.5V28.7c0-4.3-1.65-6.3-5.15-6.3-3.7 0-5.85 2.6-5.85 7.3V49H0Z"/><path transform="translate(88.5 0)" d="M18.5 13C29.6 13 37 20.1 37 31.5S29.6 50 18.5 50S0 42.9 0 31.5S7.4 13 18.5 13ZM18.5 21.6C14 21.6 11.5 25.1 11.5 31.5S14 41.4 18.5 41.4S25.5 37.9 25.5 31.5S23 21.6 18.5 21.6Z"/><path transform="translate(161.55 63) scale(-1 -1)" d="M0 14h11v4c2.7-3.4 6-4.9 10.5-4.9C29.9 13.1 34 18.1 34 27v22H22.5V28.7c0-4.3-1.65-6.3-5.15-6.3-3.7 0-5.85 2.6-5.85 7.3V49H0Z"/><path transform="translate(163.8 0)" d="M32.5 24.6h-10.6c-.2-2.6-2.2-4.1-5.6-4.1-3 0-4.8 1.1-4.8 2.9 0 5.45 22.1.7 22.1 14.9C33.6 46 27 50 16.8 50 6.8 50 .25 46.1 0 37.7h11.3c.4 3.2 2.6 4.7 6.15 4.7 3.4 0 5.1-1.2 5.1-3.2 0-5.7-21.85-.8-21.85-14.85C.7 17.35 7 13 16.7 13s15.5 3.9 15.8 11.6Z"/><path transform="translate(198.6 0)" d="M36 34.3H11c.5 4.9 3.4 7.6 8 7.6 3.3 0 5.55-1.55 6.4-3.55H36C34.3 45.55 27.75 50 18.7 50 7.2 50 0 42.6 0 31.6 0 20.7 7.55 13 18.25 13 29.8 13 36.65 20.5 36 34.3ZM11.2 27.8h13.9c-.4-4.2-2.9-6.95-6.8-6.95-3.95 0-6.35 2.15-7.1 6.95Z"/></g></svg><span>Inhouse</span></a>
+  <a href="#home">Back to top</a>
+</footer>
+
+
+<dialog id="contact" aria-labelledby="contact-title">
+  <button class="x" aria-label="Close" data-close><span aria-hidden="true">×</span></button>
+  <div id="entry">
+
+    <h2 id="contact-title">Request early access</h2>
+    <p>Our own team will use Inhouse first. Leave your work email and we’ll write to you as we open it to more companies.</p>
+    <form method="dialog" id="access-form" novalidate>
+      <label for="mail">Work email</label>
+      <input type="email" required id="mail" name="email" autocomplete="email" aria-describedby="invalid form-hint" maxlength="254" inputmode="email" autocapitalize="none" spellcheck="false">
+      <small id="invalid" role="alert" hidden>Enter an email address with a name and domain.</small>
+      <label for="idea">What would you build first? <span class="optional">Optional</span></label>
+      <textarea id="idea" name="idea" rows="3" maxlength="600"></textarea>
+      <div class="trap" aria-hidden="true"><label for="ref-code">Leave this empty</label><input type="text" id="ref-code" name="ref_code" tabindex="-1" autocomplete="off"></div>
+      <small id="send-error" role="alert" hidden>That didn’t go through. Check your connection and try again.</small>
+      <button type="submit" class="btn hot">Request early access</button>
+      <small id="form-hint">We’ll only use this to contact you about Inhouse.</small>
+    </form>
+  </div>
+  <div id="complete" hidden>
+
+    <h2 tabindex="-1" id="request-result">Request received.</h2>
+    <p>Thanks. We’ll write to the address you gave.</p>
+    <button data-close class="btn dark">Done</button>
+  </div>
+</dialog>
+
+<dialog id="tool" aria-labelledby="app-name">
+  <button class="x" aria-label="Close example" data-close><span aria-hidden="true">×</span></button>
+  <div class="mock-head">Paper Moon Co. <span> / </span> Demo</div>
+  <h2 id="app-name" tabindex="-1">Commissions</h2>
+  <div id="app-credit"></div>
+  <div id="related" hidden></div>
+  <section class="mock">
+    <p>Change Kit Kite’s eligible sales for March. Finance sets the rate for every rep.</p>
+    <div class="mock-result"><span>Kit’s March commission</span><output id="commission" for="sales">$2,450</output></div>
+    <label for="sales">Sales at a 5% rate <output id="sales-total" for="sales">$49,000</output></label>
+    <input type="range" id="sales" min="0" max="100000" step="1000" value="49000">
+    <div class="range-limits"><span>$0</span><span>$100,000</span></div>
+    <div class="mock-links">
+      <a class="plain" href="#reuse" id="inspect-open">Inspect or copy this app</a>
+      <a class="plain" href="#security" id="compare">Test access</a>
+    </div>
+  </section>
+  <section class="mock" hidden>
+    <p>Which invoice needs a call first?</p>
+    <div class="mock-result"><span id="due-label">Past due</span><output id="due">$12,600</output></div>
+    <button class="switch" type="button" id="late-toggle" aria-pressed="false">Over 30 days only<span></span></button>
+    <table aria-label="Overdue fictional invoices" id="invoices"><thead><tr><th>Account</th><th>Days late</th><th>Due</th></tr></thead>
+      <tbody><tr><td>Moonbeam Inc.</td><td>63</td><td>$7,200</td></tr><tr><td>Cloud Nine Co.</td><td>38</td><td>$3,600</td></tr><tr><td>Blue Sun Ltd.</td><td>12</td><td>$1,800</td></tr></tbody>
+    </table>
+    <details class="inspector"><summary>Inspect this app<span class="fold" aria-hidden="true">+</span></summary><dl>
+      <div><dt>Owner</dt><dd>Kit Kite</dd></div>
+      <div><dt>Source</dt><dd>Unpaid invoices from Accounting</dd></div>
+      <div><dt>Calculation</dt><dd>Add outstanding balances for the invoices shown, starting with the oldest.</dd></div>
+    </dl></details>
+  </section>
+  <section class="mock" hidden>
+    <p>How long will $600,000 last? Move the slider to change monthly net spending.</p>
+    <div class="mock-result"><span>Cash runway</span><output id="months" for="spending">12 months</output></div>
+    <label for="spending">Monthly net spending <output id="burn" for="spending">$50,000</output></label>
+    <input type="range" id="spending" min="20000" max="120000" step="5000" value="50000">
+    <div class="range-limits"><span>$20,000</span><span>$120,000</span></div>
+    <details class="inspector"><summary>Inspect this app<span class="fold" aria-hidden="true">+</span></summary><dl>
+      <div><dt>Owner</dt><dd>Lou Loop</dd></div>
+      <div><dt>Source</dt><dd>Cash balance from Finance</dd></div>
+      <div><dt>Calculation</dt><dd>Divide cash on hand by monthly net spending, assuming spending stays constant.</dd></div>
+    </dl></details>
+  </section>
+
+  <section id="example" hidden>
+    <p id="ex-prompt"></p>
+    <div class="mock-result" aria-live="polite" aria-atomic="true">
+      <span id="ex-label"></span>
+      <output id="ex-total"></output>
+      <p id="ex-sub"></p>
+    </div>
+    <div id="ex-controls"></div>
+    <div id="ex-table"></div>
+    <details class="inspector"><summary>Inspect this app<span class="fold" aria-hidden="true">+</span></summary><dl>
+      <div><dt>Data</dt><dd id="ex-source"></dd></div>
+      <div><dt>Logic</dt><dd id="ex-logic"></dd></div>
+    </dl></details>
+  </section>
+  <div class="mock-foot"><a id="return-store" href="#store">Explore the directory</a><span>All data is fictional.</span></div>
+
+</dialog>
+<script>
+(() => {
+  'use strict';
+  const $ = selector => document.querySelector(selector);
+  const all = selector => Array.from(document.querySelectorAll(selector));
+  const nav = $('#navigation'), navButton = $('#nav-toggle');
+  function toggleNav(open) {
+    nav.classList.toggle('show', open);
+    navButton.setAttribute('aria-expanded', String(open));
+    navButton.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+    navButton.textContent = open ? 'Close' : 'Menu';
+  }
+  navButton.addEventListener('click', () => toggleNav(!nav.classList.contains('show')));
+  document.addEventListener('click', e => {
+    if (!navButton.contains(e.target)) toggleNav(false);
+  });
+  document.addEventListener('focusin', e => {
+    if (!nav.contains(e.target) && !navButton.contains(e.target)) toggleNav(false);
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && nav.classList.contains('show')) {
+      toggleNav(false);
+      navButton.focus();
+    }
+  });
+  // The two headlines can be stepped manually, including with reduced motion enabled.
+  const motion=typeof matchMedia==='function'?matchMedia('(prefers-reduced-motion: reduce)'):null;
+  const heads=all('[data-words]').map(heading=>{
+    const words=heading.dataset.words.split('|');
+    const word=heading.querySelector('.term');
+    const wrapper=heading.closest('.rotor');
+    const pause=wrapper.querySelector('.pause');
+    const next=wrapper.querySelector('.next');
+    let index=0, visible=false, paused=!!motion?.matches, timer=null;
+    const active=()=>heading.id==='plain-heading'||((heading.id==='tools-head')===document.body.classList.contains('reading'));
+    function update(){
+      if(timer!==null){clearTimeout(timer);timer=null;}
+      if(!active())return;
+      const name=paused?'Play headlines':'Pause headlines';
+      pause.title=name;
+      pause.setAttribute('aria-label',name);
+      pause.classList.toggle('stopped',paused);
+      if(visible&&!paused&&!document.hidden)timer=setTimeout(advance,4200);
+    }
+    function advance(){
+      if(!active())return;
+      index=(index+1)%words.length;
+      word.textContent=words[index];
+      if(!motion?.matches&&word.animate)word.animate([{opacity:0.2,transform:'translateY(.075em)'},{opacity:1,transform:'none'}],{duration:240,easing:'ease-out'});
+      update();
+    }
+    pause.addEventListener('click',()=>{if(active()){paused=!paused;update();}});
+    next.addEventListener('click',()=>{if(active()){paused=true;advance();}});
+    if(typeof IntersectionObserver==='function'){
+      const observer=new IntersectionObserver(items=>{visible=items[0].isIntersecting;update();});
+      observer.observe(heading);
+    }else visible=typeof window!=='undefined';
+    motion?.addEventListener?.('change',event=>{if(event.matches)paused=true;update();});
+    document.addEventListener('visibilitychange',update);
+    update();
+    return update;
+  });
+  const edition = $('#edition');
+  function switchView(isPlain) {
+    document.body.classList.toggle('reading', isPlain);
+    heads.forEach(refresh=>refresh());
+    edition.textContent = isPlain ? 'Graphic view' : 'Plain view';
+    toggleNav(false);
+  }
+  edition.addEventListener('click', () => switchView(!document.body.classList.contains('reading')));
+  all('[data-set]').forEach(item => item.addEventListener('click', () => switchView(item.dataset.set === 'plain')));
+  // Early-access requests go to the address below. It adds one row to a private Google Sheet
+  // and returns {ok: true}. Nothing else on this page uses the network.
+  const REQUEST_URL = 'https://script.google.com/macros/s/AKfycbxt0pfprG5kd76xa4j5yIilvQ2U5fWzOZbhdZbHQqWJ8ZY_bVvhIgga-B2tyC3DiPSdvg/exec';
+  const PAGE_VERSION = 'a';
+  const form = $('#access-form'), contact = $('#contact'), mail = $('#mail'), idea = $('#idea');
+  const sendButton = form.querySelector('button[type=submit]'), sendError = $('#send-error');
+  const sendLabel = sendButton.textContent;
+  const emailShape = /^[^\s@]+@[^\s@.]+(\.[^\s@.]+)+$/;
+  let sending = false, openedAt = 0, turn = 0;
+  function showError(isInvalid) {
+    $('#invalid').hidden = !isInvalid;
+    mail.setAttribute('aria-invalid', String(isInvalid));
+  }
+  function setSending(on) {
+    sending = on;
+    sendButton.setAttribute('aria-disabled', String(on));
+    sendButton.textContent = on ? 'Sending…' : sendLabel;
+  }
+  function clearContact() {
+    turn++;
+    form.reset();
+    showError(false);
+    sendError.hidden = true;
+    setSending(false);
+    $('#entry').hidden = false;
+    $('#complete').hidden = true;
+    contact.setAttribute('aria-labelledby','contact-title');
+  }
+  all('[data-access]').forEach(button => button.addEventListener('click', () => {
+    clearContact();
+    openedAt = Date.now();
+    contact.showModal();
+    mail.focus();
+  }));
+  mail.addEventListener('input', () => showError(false));
+  function requestDetails() {
+    const query = new URLSearchParams(location.search);
+    let cameFrom = '';
+    try { cameFrom = document.referrer ? new URL(document.referrer).hostname : ''; } catch (_) {}
+    return {
+      email: mail.value.trim(),
+      idea: idea.value.trim(),
+      ref_code: $('#ref-code').value,
+      page_version: PAGE_VERSION,
+      site: location.hostname,
+      came_from: cameFrom,
+      campaign: ['utm_source','utm_medium','utm_campaign'].map(key => query.get(key) || '').filter(Boolean).join(' / '),
+      seconds_open: Math.round((Date.now() - openedAt) / 1000)
+    };
+  }
+  async function sendRequest(details) {
+    if (!/^https:\/\/|^http:\/\/(localhost|127\.0\.0\.1)[:/]/.test(REQUEST_URL)) return {ok:false};
+    const stop = new AbortController();
+    const timer = setTimeout(() => stop.abort(), 20000);
+    try {
+      // A plain-text body keeps this a simple cross-site request, which the receiving script needs.
+      const reply = await fetch(REQUEST_URL, {
+        method: 'POST',
+        headers: {'Content-Type': 'text/plain;charset=utf-8'},
+        body: JSON.stringify(details),
+        credentials: 'omit', redirect: 'follow', referrerPolicy: 'no-referrer', cache: 'no-store',
+        signal: stop.signal
+      });
+      if (!reply.ok) return {ok:false};
+      const result = await reply.json();
+      return result && typeof result === 'object' ? result : {ok:false};
+    } catch (_) {
+      return {ok:false};
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    if (sending) return;
+    sendError.hidden = true;
+    if (!mail.validity.valid || !emailShape.test(mail.value.trim())) {
+      showError(true);
+      mail.focus();
+      return;
+    }
+    const mine = ++turn;
+    setSending(true);
+    const result = await sendRequest(requestDetails());
+    if (mine !== turn) return;
+    setSending(false);
+    if (result.ok !== true) {
+      if (result.error === 'email') { showError(true); mail.focus(); return; }
+      sendError.hidden = false;
+      sendButton.focus();
+      return;
+    }
+    form.reset();
+    $('#entry').hidden = true;
+    $('#complete').hidden = false;
+    contact.setAttribute('aria-labelledby','request-result');
+    $('#request-result').focus();
+  });
+  contact.addEventListener('close', clearContact);
+  all('[data-close]').forEach(button => button.addEventListener('click', () => button.closest('dialog').close()));
+  all('dialog').forEach(modal => modal.addEventListener('click', event => {
+    if (event.target !== modal) return;
+    const r = modal.getBoundingClientRect();
+    if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) modal.close();
+  }));
+
+  const tool = $('#tool');
+  const money = value => '$' + Number(value).toLocaleString('en-US');
+  const sales = $('#sales'), spending = $('#spending');
+  // A copy changes the reporting period. It always calls the same monthly rule.
+  const approvedPay = eligibleSales => Math.round(eligibleSales * .05);
+  const exampleSales = [
+    [40000, 36000, Number(sales.value)],
+    [18000, 28000, 23600],
+    [64000, 71000, 74400]
+  ];
+  const firstQuarter = values => values.map(approvedPay).reduce((sum, amount) => sum + amount, 0);
+  const aprilSales=[62000,31500,56800];
+  let copied=false,quarter=false,role='sales',payday='March',request=0;
+  const visitLog=[];
+  function renderAccess(record=false,repeat=false){
+    const denied=role==='former';
+    const rows=denied?0:role==='finance'?3:1;
+    const month=quarter?'Q1':payday;
+    const visitor={finance:'Finance',sales:'Kit Kite',former:'Former employee'}[role];
+    all('[data-role]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.role===role)));
+    all('[data-payday]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.payday===payday)));
+    $('#role-title').textContent=quarter?'Open copy as':'Open as';
+    $('#paydays').hidden=quarter;
+    $('#shared-path').textContent='paper-moon.example/apps/'+(quarter?'quarterly-commissions':'commissions');
+    $('#access-label').textContent=denied?'Account closed':visitor+' · '+month;
+    $('#real-rows').hidden=denied;
+    $('.denied').hidden=!denied;
+    $('#employee').classList.toggle('blocked',denied);
+    let rule='';
+    all('#real-rows tbody tr').forEach((row,i)=>{
+      row.hidden=i>=rows;
+      const salesCell=row.querySelectorAll('td')[1],payCell=row.querySelectorAll('td')[2];
+      if(row.hidden){salesCell.textContent='';payCell.textContent='';return;}
+      const history=exampleSales[i];
+      const input=quarter?history.reduce((sum,n)=>sum+n,0):payday==='March'?history[2]:aprilSales[i];
+      const result=quarter?firstQuarter(history):approvedPay(input);
+      salesCell.textContent=money(input);
+      payCell.textContent=money(result);
+      if(i===0)rule='Finance’s rule for Kit in '+month+' · '+money(input)+' × 5% = '+money(result)+'.';
+    });
+    let summary=denied?'The company account is closed. The link gives no access.':role==='finance'?'Finance can see all three reps.':'Kit sees only their own commission.';
+    if(!denied && repeat){
+      const pay=$('#real-rows tbody tr td:last-child').textContent;
+      summary='Same sales, same formula. Kit’s payout is still '+pay+'.';
+    } else if(!denied && !quarter && payday==='April' && role==='sales'){
+      summary='Kit’s sales changed in April. The link and the 5% rule stayed the same.';
+    }
+    $('#explain-rule').textContent=denied?'Inhouse checks access on every request.':quarter?'The copy adds three months of payouts using Finance’s 5% rule.':rule;
+    $('#run-again').textContent=denied?'Try again':'Run again';
+    if(record){
+      visitLog.unshift([String(++request).padStart(2,'0'),(quarter?'Quarterly copy':'Commissions')+' · '+month,visitor,denied?'Denied':rows===1?'1 row':'3 rows']);
+      if(visitLog.length>6)visitLog.pop();
+      $('#requests-heading').textContent='Sample request log ('+request+')';
+      const log=$('#request-log');
+      log.replaceChildren();
+      for(const parts of visitLog){
+        const row=document.createElement('li');
+        for(const val of parts){const span=document.createElement('span');span.textContent=val;row.append(span);}
+        log.append(row);
+      }
+    }
+    $('#explain').textContent=summary+(record?' Request '+request+' logged.':'');
+  }
+  function seeAs(next){role=next;renderAccess(true);}
+  $('#run-again').addEventListener('click',()=>renderAccess(true,true));
+  all('[data-payday]').forEach(btn=>btn.addEventListener('click',()=>{payday=btn.dataset.payday;renderAccess(true);}));
+  $('#from-demo').addEventListener('click',()=>{$('#inspector').open=true;});
+  function displaySheet(log = false) {
+    const marchPay = approvedPay(exampleSales[0][2]);
+    $('#sheet-title').textContent = quarter ? 'Quarterly commissions' : 'Commissions';
+    $('#view-tag').textContent = quarter ? 'Copy' : 'Original';
+    $('#authors').textContent = quarter ? 'Kit Kite · Sales · From Dot Dash’s Commissions' : 'Dot Dash · Finance';
+    $('#kit-period').textContent = quarter ? 'Kit’s Q1 commission' : 'Kit’s March commission';
+    $('#kit-pay').textContent = money(quarter ? firstQuarter(exampleSales[0]) : marchPay);
+    $('#jan-pay').textContent = money(approvedPay(exampleSales[0][0]));
+    $('#feb-pay').textContent = money(approvedPay(exampleSales[0][1]));
+    $('#march-pay').textContent = money(marchPay);
+    $('#back-to-month').hidden = !quarter;
+    $('#quarter-detail').hidden = !quarter;
+    $('#equation').textContent = quarter ? '5% each month' : money(exampleSales[0][2]) + ' × 5%';
+    $('#source-app').textContent = quarter ? 'Commissions by Dot Dash' : 'Original by Dot Dash';
+    $('#formula-text').textContent = quarter ? 'Add the January, February and March results from Finance’s 5% formula.' : 'Finance multiplies the rep’s eligible sales by 5%.';
+    $('#make-copy').hidden = copied;
+    ['#copied-entry','#security-switch','#switch-sheet','.copy-actions'].forEach(id => { $(id).hidden = !copied; });
+    all('[data-period]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.period === (quarter ? 'quarter' : 'month'))));
+    $('#copy-status').textContent = copied ? (quarter ? 'Copy created. The original and its formula are unchanged.' : 'The monthly original is unchanged. Your copy shows the quarter.') : 'Fictional example. Changes last until you reload.';
+    updateStore();
+    renderAccess(log);
+  }
+  function calculate() {
+    exampleSales[0][2] = Number(sales.value);
+    $('#sales-total').textContent = money(sales.value);
+    $('#commission').textContent = money(approvedPay(sales.value));
+    sales.setAttribute('aria-valuetext',money(sales.value));
+    displaySheet();
+  }
+  function runway() {
+    $('#burn').textContent = money(spending.value);
+    spending.setAttribute('aria-valuetext',money(spending.value));
+    const months = 600000 / Number(spending.value);
+    $('#months').textContent = months.toLocaleString('en-US',{maximumFractionDigits:1}) + ' months';
+  }
+  sales.addEventListener('input', calculate);
+  spending.addEventListener('input', runway);
+
+  $('#make-copy').addEventListener('click', () => {
+    payday='March';
+    copied = true;
+    quarter = true;
+    $('#inspector').open = false;
+    displaySheet();
+    $('#switch-sheet [data-period="quarter"]').focus();
+  });
+  $('#back-to-month').addEventListener('click', () => {
+    quarter = false;
+    displaySheet();
+    $('#switch-sheet [data-period="month"]').focus();
+  });
+  $('#discard-copy').addEventListener('click', () => {
+    payday='March';
+    copied = false;
+    quarter = false;
+    role = 'sales';
+    $('#inspector').open = false;
+    sales.value = '49000';
+    calculate();
+    $('#make-copy').focus();
+  });
+  all('[data-period]').forEach(button => button.addEventListener('click', () => {
+    quarter = copied && button.dataset.period === 'quarter';
+    displaySheet(!!button.closest('#security-switch'));
+  }));
+  $('#open-copy').addEventListener('click', () => {
+    quarter = copied;
+    displaySheet();
+  });
+  function inspectOriginal() {
+    quarter = false;
+    displaySheet();
+    $('#inspector').open = true;
+  }
+  $('.inspect-link').addEventListener('click', inspectOriginal);
+  $('#inspect-open').addEventListener('click', () => {
+    tool.close();
+    inspectOriginal();
+    $('#inspector summary').focus({preventScroll:true});
+  });
+  $('#check-role').addEventListener('click', () => {
+    payday='March';
+    seeAs('sales');
+    $('[data-role="sales"]').focus({preventScroll:true});
+  });
+  all('[data-role]').forEach(button => button.addEventListener('click', () => seeAs(button.dataset.role)));
+
+  const late = $('#late-toggle');
+  late.addEventListener('click', () => {
+    const overdue = late.getAttribute('aria-pressed') === 'false';
+    late.setAttribute('aria-pressed', String(overdue));
+    $('#invoices tbody tr:last-child').hidden = overdue;
+    $('#due-label').textContent = overdue ? 'Over 30 days past due' : 'Past due';
+    $('#due').textContent = overdue ? '$10,800' : '$12,600';
+  });
+
+  // An example company. Only the demo inputs change, and only on this page.
+  const catalog = [{"id":"commission","name":"Commissions","owner":"Dot Dash","team":"Finance","users":156,"purpose":"Check your next payout","parent":null,"source":"","logic":"","prompt":"","index":0},{"id":"late","name":"Collections","owner":"Kit Kite","team":"Sales","users":35,"purpose":"See which customers owe the most","parent":null,"source":"","logic":"","prompt":"","index":1},{"id":"cash","name":"Cash runway","owner":"Lou Loop","team":"Finance","users":16,"purpose":"Test a change in monthly spending","parent":null,"source":"","logic":"","prompt":"","index":2},{"id":"deal","name":"Discount check","owner":"Max Map","team":"Sales","users":61,"purpose":"See how far you can cut the price","parent":null,"source":"List prices and costs from Finance","logic":"Subtract cost from the offer, then divide by the offer. The margin floor is 30%.","prompt":"A buyer wants 15% off a $30,000 deal. It costs us $18,000 to deliver. Is there room?","index":3},{"id":"renew","name":"Renewal calendar","owner":"Dot Dash","team":"Finance","users":93,"purpose":"Catch the deadline to cancel a contract","parent":null,"source":"Contract dates, notice periods and annual fees from Finance","logic":"Subtract each notice period from its renewal date. Add the annual fees for contracts with deadlines inside the selected window.","prompt":"Our software contracts renew automatically. Which ones need a decision soon?","index":4},{"id":"seats","name":"Unused seats","owner":"Pip Page","team":"IT","users":59,"purpose":"Find licenses to cut before renewal","parent":"renew","source":"Renewal calendar plus sign-in records from IT","logic":"Keep the notice deadlines. Subtract active users from paid seats and multiply by the annual price per seat. Check with each owner before you cancel a seat.","prompt":"Pip kept Finance’s contract deadlines and added sign-ins. Which licenses are worth a look before we renew?","index":5},{"id":"away","name":"Who’s out?","owner":"Bea Bell","team":"People","users":86,"purpose":"Check who’s away before booking a meeting","parent":null,"source":"Approved leave from People","logic":"Show only absences that overlap the selected day. Leave reasons stay private.","prompt":"The whole team needs to meet this week. Pick a day to see who would miss it.","index":6},{"id":"start","name":"New hire checklist","owner":"Bea Bell","team":"People","users":31,"purpose":"Get a new colleague ready for Monday","parent":null,"source":"Start dates, IT requests and manager assignments","logic":"Count finished tasks for this hire. Each department owns its own tasks.","prompt":"Jo June starts on Monday. Mark each task complete as the team gets ready.","index":7},{"id":"calls","name":"Overdue follow-up","owner":"Sal Sun","team":"Operations","users":23,"purpose":"Prioritize the first customer call","parent":"late","source":"Collections plus the account owner list","logic":"Keep the unpaid invoices. Assign the oldest overdue balance in each account to its owner, then filter by days late.","prompt":"Sal added the account owner to each unpaid invoice so two people don’t call the same customer.","index":8},{"id":"travel","name":"Trip budget","owner":"Wes West","team":"Operations","users":44,"purpose":"Check a trip against the travel allowance","parent":null,"source":"Travel policy and the trip estimate","logic":"Add airfare and three nights of lodging. Compare the total with the $1,250 limit.","prompt":"A flight costs $475. You need three nights in a hotel. What nightly rate fits the trip budget?","index":9},{"id":"handoff","name":"Customer handoff","owner":"Sal Sun","team":"Operations","users":28,"purpose":"See what’s missing before kickoff","parent":null,"source":"Signed orders and project records","logic":"Check the handoff tasks against the signed order before the first meeting.","prompt":"Cloud Nine signed on Friday. What does the account team still need from Sales?","index":10},{"id":"hiring","name":"Hiring plan","owner":"Bea Bell","team":"People","users":12,"purpose":"See how hiring changes cash runway","parent":"cash","source":"Cash runway plus planned payroll from People","logic":"Use the same cash balance and monthly spending as Cash runway. Add $10,000 per new hire per month. Assume no other changes.","prompt":"Bea added planned hires to Lou’s cash forecast. Change spending in the original and this forecast changes too.","index":11},{"id":"quote","name":"Quote builder","owner":"Wes West","team":"Operations","users":49,"purpose":"Turn an approved price into installments","parent":"deal","source":"Discount check plus billing terms from Operations","logic":"Read the offer and margin from Discount check. Divide a qualifying offer into equal payments.","prompt":"Wes kept the margin rule from Sales and added payment terms. The offer changes when you edit Discount check.","index":12},{"id":"expenses","name":"Expense check","owner":"Lou Loop","team":"Finance","users":52,"purpose":"Know whether you need a receipt","parent":null,"source":"Expense policy from Finance","logic":"Require a receipt from $25 and manager approval from $250. The example covers domestic purchases only.","prompt":"You just bought supplies for a customer workshop. What paperwork do you need for reimbursement?","index":13},{"id":"coverage","name":"Support coverage","owner":"Jo Jet","team":"Operations","users":68,"purpose":"Spot a short shift before it starts","parent":"away","source":"Who’s out? plus the support rota","logic":"Start with four scheduled agents and subtract approved absences on the support team. The minimum is three agents.","prompt":"Jo combined the leave calendar with the support rota. Does the desk need a substitute?","index":14},{"id":"leaving","name":"Last day checklist","owner":"Pip Page","team":"IT","users":8,"purpose":"Coordinate equipment returns and handoffs","parent":"start","source":"New hire checklist plus the equipment register","logic":"Reuse the task list and department owners. Replace setup steps with return and transfer tasks. Company sign-in ends with the company account.","prompt":"Pip reused the onboarding checklist for departures. Rory’s last day is Friday.","index":15},{"id":"forecast","name":"Sales forecast","owner":"Max Map","team":"Sales","users":42,"purpose":"See which deal gets you to quota","parent":null,"source":"Closed sales and open proposals","logic":"Add the selected deals to $382,000 in signed orders. Compare the total with a $500,000 target.","prompt":"With $382,000 booked this quarter, which deals do you need to hit $500,000?","index":16},{"id":"queue","name":"Support queue","owner":"Jo Jet","team":"Operations","users":26,"purpose":"Find tickets close to a missed reply","parent":null,"source":"Unanswered tickets and customer service agreements","logic":"Sort open tickets by the time left until a first response is due. Include only those inside the selected window.","prompt":"There are four unanswered tickets. Which customers need a reply before your next meeting?","index":17}];
+  const byId = Object.fromEntries(catalog.map(app => [app.id, app]));
+  const gridRows = all('.ranking li');
+  const expand = $('#expand');
+  let filter = 'All', expanded = false;
+  function updateStore() {
+    const total = catalog.length + Number(copied);
+    const matches = gridRows.filter(row => {
+      if (row.id === 'copied-entry') return copied && ['All','Sales','Copies'].includes(filter);
+      const app = byId[row.querySelector('button').dataset.demo];
+      return filter === 'All' || filter === app.team || (filter === 'Copies' && app.parent);
+    });
+    const shown = filter === 'All' && !expanded ? matches.slice(0,6) : matches;
+    gridRows.forEach(row => row.hidden = !shown.includes(row));
+    $('#visible-count').textContent = shown.length + ' of ' + total + ' apps';
+    expand.textContent = expanded ? 'Show top 6' : 'Show all ' + total + ' apps';
+    expand.hidden = filter !== 'All';
+    expand.setAttribute('aria-expanded',String(expanded));
+    all('[data-filter]').forEach(button => button.setAttribute('aria-pressed',String(button.dataset.filter === filter)));
+  }
+  all('[data-filter]').forEach(button => button.addEventListener('click', () => {
+    filter = button.dataset.filter;
+    expanded = false;
+    updateStore();
+  }));
+  expand.addEventListener('click', () => {
+    expanded = !expanded;
+    updateStore();
+    const target = expanded ? gridRows[6].querySelector('button') : $('[data-filter="All"]');
+    target.focus({preventScroll:true});
+    target.scrollIntoView?.({block:expanded ? 'center' : 'start'});
+  });
+  $('#see-copy').addEventListener('click', () => {
+    filter = 'All'; expanded = true;
+    updateStore();
+    $('#open-copy').focus({preventScroll:true});
+  });
+
+  const example = $('#example');
+  const choose = (key, label, choices, value) => {
+    const buttons = choices.map(([num,t]) => '<button type="button" data-key="'+key+'" data-val="'+num+'" aria-pressed="'+ (value===num) +'">'+t+'</button>').join('');
+    return '<div class="pick"><span>'+label+'</span><div role="group" aria-label="'+label+'">'+buttons+'</div></div>';
+  };
+  const range = (key, label, min, max, step) =>
+    '<label for="v-'+key+'">'+label+' <output id="read-'+key+'" for="v-'+key+'"></output></label>'+
+    '<input type="range" id="v-'+key+'" data-var="'+key+'" min="'+min+'" max="'+max+'" step="'+step+'" value="'+state[key]+'">';
+  const checklist = (key, items) => '<div class="tasks">'+items.map((item,i)=>
+    '<label><input type="checkbox" data-check="'+key+'" value="'+i+'" '+(state[key][i]?'checked':'')+'>'+item+'</label>').join('')+'</div>';
+  function ledger(headers, data) {
+    const cellRow = (row,tag) => '<tr>'+row.map(value=>'<'+tag+'>'+value+'</'+tag+'>').join('')+'</tr>';
+    return '<table><thead>'+cellRow(headers,'th')+'</thead><tbody>'+data.map(row=>cellRow(row,'td')).join('')+'</tbody></table>';
+  }
+  const state = {off:15, window:30, day:0, start:[true,false,false], leaving:[false,true,false], handoff:[true,false,false],
+    calls:30,hotel:275,hires:2,terms:3,receipt:45,forecast:[true,false,false],queue:30};
+  const jobs = {
+    start:['Order laptop · IT','Invite to payroll · People','Book a first meeting · Manager'],
+    leaving:['Transfer accounts · Sales','Collect laptop · IT','Assign open cases · Support'],
+    handoff:['Confirm terms · Sales','Name the project lead · Operations','Schedule kickoff · Support']
+  };
+  const terms = [[30,'30 days'],[60,'60 days'],[90,'90 days']];
+  const days = ['Monday','Tuesday','Wednesday'];
+  const absences = [
+    [['Pip Page','IT'],['Jo Jet','Support'],['May Moon','Support']],
+    [['Sal Sun','Operations']],
+    [['Kit Kite','Sales'],['May Moon','Support']]
+  ];
+  const contracts = [
+    ['Lunar Docs',9,180,72,12],['Orbit Calls',45,80,65,20],['Star Forms',79,50,42,48]
+  ];
+  const prospects = [['Luna',75000],['Daybreak',44000],['Comet',27000]];
+  function controlsFor(id) {
+    if (jobs[id]) return checklist(id,jobs[id]);
+    switch(id) {
+      case 'deal': return range('off','Discount',0,30,1);
+      case 'seats': case 'renew': return choose('window','Notice due in the next',terms,state.window);
+      case 'away': case 'coverage': return choose('day','Day of the week',days.map((day,i)=>[i,day]),state.day);
+      case 'calls': return choose('calls','How far past due?',[[0,'Any'],[30,'Over 30 days'],[60,'Over 60 days']],state.calls);
+      case 'travel': return range('hotel','Nightly rate including tax',100,400,5);
+      case 'hiring': return range('hires','New hires',0,10,1);
+      case 'quote': return choose('terms','Equal payments',[[1,'One'],[2,'Two'],[3,'Three'],[6,'Six']],state.terms);
+      case 'expenses': return range('receipt','Purchase amount',5,500,5);
+      case 'forecast': return checklist(id,prospects.map(([account,n])=>account+' · '+money(n)));
+      case 'queue': return choose('queue','Replies due in the next',[[15,'15 min'],[30,'30 min'],[60,'60 min']],state.queue);
+      default: return '';
+    }
+  }
+  function resultFor(id) {
+    const s = state;
+    const offer = 30000 - 300*s.off;
+    const margin = 100*(1-18000/offer);
+    if (jobs[id]) {
+      const done = s[id].filter(Boolean).length;
+      return ['Tasks completed',done+' of 3', done===3?'All three steps are complete.':'Up next · '+jobs[id][s[id].indexOf(false)]];
+    }
+    if (id === 'renew' || id === 'seats') {
+      const seats = id==='seats';
+      const matched = contracts.filter(row => row[1] <= s.window);
+      const rows = matched.map(([name,d,paid,active,rate]) => [name,d+' days',(paid-active)*12*rate,paid*12*rate,paid-active]);
+      const annual = rows.reduce((n,row)=>n+row[seats?2:3],0);
+      const table = ledger(['Contract',seats?'Idle seats':'Notice due','Annual cost'],rows.map(row=>[row[0],row[seats?4:1],money(row[seats?2:3])]));
+      return [seats?'Annual cost of idle seats':'Annual fees up for renewal',money(annual),seats?'For Lunar Docs, 108 of 180 seats sat idle for 30 days. At $12 per seat per month, that’s $15,552 a year on this contract alone.':'Lunar Docs renews in 39 days and requires 30 days’ notice. That leaves nine days to decide.',table];
+    }
+    switch (id) {
+      case 'deal':
+        return ['Offer after discount',money(offer),margin.toFixed(1)+'% margin. '+(margin>=30?'Meets the 30% minimum. You can quote this price.':'Below the 30% minimum. Try a discount of 14% or less.')];
+      case 'quote':
+        return margin<30 ? ['Proposed price · '+money(offer),'Needs review','This offer falls below 30% margin. Lower the discount in Discount check, then come back here.'] :
+        ['Amount per payment',money(offer/s.terms),money(offer)+' at a '+s.off+'% discount. '+s.terms+(s.terms===1?' payment.':' equal payments.')];
+      case 'away': {
+        const out=absences[s.day];
+        return [days[s.day],out.length+' away',s.day===1?'The fewest absences of these three days.':'Check Tuesday for a better turnout.',ledger(['Name','Team'],out)];
+      }
+      case 'coverage': {
+        const onDuty = 4-absences[s.day].filter(row=>row[1]==='Support').length;
+        return ['Agents on duty · '+days[s.day],onDuty+' of 4',onDuty<3?'One short of the three needed. Find cover.':'At least three agents are available. The shift is covered.'];
+      }
+      case 'calls': {
+        const rows=[['Moonbeam','Kit Kite',63,7200],['Cloud Nine','Max Map',38,3600],['Blue Sun','Sal Sun',12,1800]].filter(r=>r[2]>s.calls);
+        return ['Total to follow up',money(rows.reduce((n,r)=>n+r[3],0)),'Call Moonbeam first. Its $7,200 invoice is 63 days late.',ledger(['Account','Owner','Days late'],rows.map(r=>r.slice(0,3)))];
+      }
+      case 'travel': {
+        const total=475+3*s.hotel;
+        return ['Estimated trip cost',money(total),total>1250?money(total-1250)+' over budget. Try $255 a night.':money(1250-total)+' left in the travel budget.'];
+      }
+      case 'hiring': {
+        const cost=Number(spending.value)+s.hires*10000;
+        return ['Cash runway after hiring',(600000/cost).toLocaleString('en-US',{maximumFractionDigits:1})+' months',money(cost)+' in monthly spending, including '+money(s.hires*10000)+' in new payroll.'];
+      }
+      case 'expenses':
+        return ['What to submit',s.receipt<25?'Amount only':s.receipt<250?'Receipt':'Receipt + approval', 'Keep a receipt for $25 or more. At $250, ask your manager to approve it too.'];
+      case 'forecast': {
+        const total=382000+prospects.reduce((sum,r,i)=>sum+(s.forecast[i]?r[1]:0),0);
+        return ['Projected orders',money(total),total>=500000?money(total-500000)+' above the $500,000 goal.':money(500000-total)+' short of the $500,000 goal.'];
+      }
+      case 'queue': {
+        const rows=[['Moonbeam',5],['Luna',18],['Daybreak',27],['Comet',57]].filter(r=>r[1]<=s.queue);
+        return ['Replies due',rows.length+(rows.length===1?' ticket':' tickets'),'Reply to Moonbeam first. You have five minutes left.',ledger(['Account','Time left'],rows.map(([a,t])=>[a,t+' min']))];
+      }
+    }
+  }
+
+  let selected = null;
+  function refreshExample() {
+    const id=selected.id;
+    const [title,total,caption,table] = resultFor(id);
+    $('#ex-label').textContent=title;
+    $('#ex-total').textContent=total;
+    $('#ex-sub').textContent=caption;
+    $('#ex-table').innerHTML=table||'';
+    all('#ex-controls [data-var]').forEach(input => {
+      const k=input.dataset.var;
+      const value=k==='off'?state[k]+'%':k==='hires'?String(state[k]):money(state[k]);
+      $('#read-'+k).textContent=value;
+      input.setAttribute('aria-valuetext',value);
+    });
+    all('#ex-controls [data-key]').forEach(button => button.setAttribute('aria-pressed', String(Number(button.dataset.val)===state[button.dataset.key])));
+  }
+  function tellStory(app) {
+    const links=$('#related');
+    const child=catalog.find(x=>x.parent===app.id);
+    const origin=byId[app.parent];
+    const relative=origin||child;
+    links.replaceChildren();
+    links.hidden = !relative;
+    if(!relative) return;
+    const intro = document.createElement('span');
+    intro.textContent=origin?'Adapted from':child.team+' made a copy';
+    const jump = document.createElement('button');
+    jump.setAttribute('class','text-link');
+    jump.setAttribute('data-related',relative.id);
+    jump.textContent=relative.name;
+    jump.addEventListener('click',()=>openApp(relative.index));
+    links.append(intro,jump);
+  }
+  function openApp(index) {
+    const app = selected = catalog[index];
+    $('#app-name').textContent=app.name;
+    $('#app-credit').textContent='Built by '+app.owner+' · '+app.team+' · '+app.users+' weekly users';
+    all('.mock').forEach((view,i)=>view.hidden=index!==i);
+    all('#tool details').forEach(detail=>detail.open=false);
+    example.hidden=index<3;
+    if (index>=3) {
+      $('#ex-prompt').textContent=app.prompt;
+      $('#ex-controls').innerHTML=controlsFor(app.id);
+      $('#ex-source').textContent=app.source;
+      $('#ex-logic').textContent=app.logic;
+      refreshExample();
+    }
+    tellStory(app);
+    if(!tool.hasAttribute('open')) tool.showModal();
+    $('#app-name').focus({preventScroll:true});
+    tool.scrollTop=0;
+  }
+  $('#ex-controls').addEventListener('input', e=>{
+    const input=e.target;
+    if (input.dataset.var) state[input.dataset.var]=Number(input.value);
+    else if(input.dataset.check) state[input.dataset.check][Number(input.value)]=input.checked;
+    else return;
+    refreshExample();
+  });
+  $('#ex-controls').addEventListener('click', e=>{
+    const button=e.target.closest('[data-key]');
+    if(!button) return;
+    state[button.dataset.key]=Number(button.dataset.val);
+    refreshExample();
+  });
+  all('[data-demo]').forEach(b=>{
+    b.setAttribute('aria-haspopup','dialog');
+    b.addEventListener('click',()=>openApp(byId[b.dataset.demo].index));
+  });
+  $('#return-store').addEventListener('click',()=>{
+    tool.close();
+    filter='All'; expanded=false; updateStore();
+    $('#store').focus({preventScroll:true});
+  });
+  calculate();
+  runway();
+  renderAccess(true);
+  $('#compare').addEventListener('click', () => {
+    tool.close();
+    quarter = false;
+    role = 'finance';
+    payday='March';
+    displaySheet(true);
+    $('[data-role="finance"]').focus({preventScroll:true});
+  });
+  const entries = all('#bill-rows tr').map(row => ({
+    row, name:row.querySelector('.bill-name'), label:row.querySelector('.bill-pick'),
+    box:row.querySelector('.bill-pick input'), cost:row.querySelector('.cost'),
+    input:row.querySelector('.cost input'), issue:row.querySelector('.cost-issue')
+  }));
+  const moreIdeas=$('#bill-more'), beginList=$('#bill-enter');
+  let longList=false;
+  function showIdeas(editing) {
+    entries.forEach(({row,name,label,cost,box},index)=>{
+      row.hidden=!(editing||longList||index<4);
+      name.hidden=editing;
+      label.hidden=!editing;
+      cost.hidden=!editing||!box.checked;
+    });
+    $('#bill-controls').hidden=editing;
+    $('#bill-panel').hidden=$('#bill-total').hidden=!editing;
+    moreIdeas.textContent=longList?'Show fewer examples':'Show 6 more examples';
+    moreIdeas.setAttribute('aria-expanded',String(longList));
+    updateBill();
+  }
+  function updateBill() {
+    const selected=[];
+    let amount=0, known=0, errors=0;
+    entries.forEach(({box,cost,name,input,issue})=>{
+      const enabled=box.checked;
+      cost.hidden=!enabled||$('#bill-panel').hidden;
+      const raw=input.value.trim();
+      const invalid=enabled&&raw!==''&&!/^\$?(?:\d{1,12}|\d{1,3}(?:,\d{3}){1,3})$/.test(raw);
+      issue.hidden=!invalid||$('#bill-panel').hidden;
+      input.setAttribute('aria-invalid',String(invalid));
+      if(!enabled)return;
+      selected.push(name.textContent);
+      if(invalid){errors++;return;}
+      if(raw!==''){
+        amount+=Number(raw.replace(/[$,]/g,''));
+        known++;
+      }
+    });
+    const n=selected.length;
+    $('#bill-dollars').textContent=errors?'Check amounts':money(amount);
+    $('#bill-count').textContent=n===0?'Select a subscription to start.':
+      errors?'Correct the highlighted amounts to see the total.':
+      n+' subscription'+(n===1?'':'s')+' selected. Annual cost entered for '+known+' of '+n+'.';
+    $('#bill-chosen').textContent=selected.join(' · ');
+    $('#bill-chosen').hidden=!n;
+    beginList.textContent=n?'Review your kill list ('+n+')':'Make a software kill list';
+  }
+  moreIdeas.addEventListener('click',()=>{
+    longList=!longList;
+    showIdeas(false);
+    if(longList){
+      entries[4].row.setAttribute('tabindex','-1');
+      revealBill(entries[4].row);
+    }else{
+      moreIdeas.focus({preventScroll:true});
+      moreIdeas.scrollIntoView?.({block:'nearest'});
+    }
+  });
+  function revealBill(target) {
+    target.focus({preventScroll:true});
+    target.scrollIntoView?.({block:'start'});
+  }
+  beginList.addEventListener('click',()=>{showIdeas(true);revealBill($('#bill-list-title'));});
+  $('#bill-exit').addEventListener('click',()=>{showIdeas(false);revealBill($('#bill-title'));});
+  entries.forEach(({box,input})=>{
+    box.addEventListener('change',updateBill);
+    input.addEventListener('input',updateBill);
+  });
+  $('#bill-reset').addEventListener('click',()=>{
+    entries.forEach(({box,input})=>{box.checked=false;input.value='';});
+    updateBill();
+  });
+  showIdeas(false);
+
+
+})();
+
+</script>
+</body></html>
